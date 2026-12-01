@@ -1,5 +1,5 @@
 (()=>{
- const q=new URLSearchParams(location.search),sources=['instagram','facebook','google','direct'],contents=['bio','reel','page','group-golf-lovers-toronto-gta','group-fun-things-toronto','group-affordable-golf-ontario','group-small-business-toronto','group-gta-business-community','group-north-york'];
+ const q=new URLSearchParams(location.search),sources=['instagram','facebook','google','direct'],contents=['bio','reel','page','group-golf-lovers-toronto-gta','group-fun-things-toronto','group-affordable-golf-ontario','group-small-business-toronto','group-gta-business-community','group-north-york','group-first-time-homebuyer-ontario','group-toronto-buy-sell-marketplace','group-real-estate-toronto-gta'];
  const source=q.get('utm_source')||(!document.referrer?'direct':new URL(document.referrer).hostname.includes('google.')?'google':'other');
  const a={source:sources.includes(source)?source:'other',content:contents.includes(q.get('utm_content'))?q.get('utm_content'):'unassigned',test:q.get('ns_test')==='1'||location.hostname!=='northsidegta.ca'&&location.hostname!=='www.northsidegta.ca'};
  window.moveAttribution=a;
