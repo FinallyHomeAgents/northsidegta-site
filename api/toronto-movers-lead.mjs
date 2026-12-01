@@ -1,3 +1,4 @@
+import {attribution} from '../lib/attribution.mjs';
 import {record} from '../lib/toronto-movers-metrics.mjs';
 // Reuses the existing NorthSide protection and website inquiry delivery modules.
 // No delivery is possible without BOTH production environment and explicit launch flag.
@@ -20,7 +21,9 @@ export function createMoveHandler({env=process.env,guard,deliver,measure=record,
   const configured=env.FORMSPREE_CONTACT_URL||env.REACT_APP_FORMSPREE_CONTACT_URL;
   const destination=configured?(/^https:\/\/formspree\.io\/f\/([a-z0-9]+)$/i.exec(configured)||[])[1]:(env.REACT_APP_FORMSPREE_CONTACT_ID||'mwpborow');
   if(!destination){await reservation.release().catch(()=>{});return res.status(503).json({ok:false,error:'The form is temporarily unavailable.'});}
-  const fields={name,email,phone,needs,request:'NorthSide Move Analysis',response_time:'Within two business days',consent:true,consent_text:'I’d like Matthew or Landon to contact me about my move.',submitted_at:now(),marketing_consent:false,_subject:'Toronto Movers — Move Analysis',_replyto:email};
+  const a=attribution(b.attribution);
+  if(a.test){await reservation.release().catch(()=>{});return res.status(200).json({ok:true,preview:true});}
+  const fields={name,email,phone,needs,tracking_source:a.source,tracking_content:a.content,request:'NorthSide Move Analysis',response_time:'Within two business days',consent:true,consent_text:'I’d like Matthew or Landon to contact me about my move.',submitted_at:now(),marketing_consent:false,_subject:'Toronto Movers — Move Analysis',_replyto:email};
   const mapped={method:req.method,headers:req.headers,socket:req.socket,body:{destination,source:'contact',pageUrl:'https://northsidegta.ca/toronto-movers',submissionId:b.submissionId,fields}};
   // Keep delivery routing and HQ behavior governed by the existing website settings.
   try{
@@ -29,7 +32,7 @@ export function createMoveHandler({env=process.env,guard,deliver,measure=record,
    let status=200,result;
    const capture={setHeader:(...args)=>res.setHeader(...args),status(code){status=code;return this;},json(body){result=body;return this;}};
    await send(mapped,capture);
-   if(result?.ok){await reservation.complete().catch(()=>{});await measure({event:'lead_confirmed',id:b.submissionId},{env}).catch(()=>{});}else{await reservation.release().catch(()=>{});}
+   if(result?.ok){await reservation.complete().catch(()=>{});await measure({event:'lead_confirmed',id:b.submissionId,...a},{env}).catch(()=>{});}else{await reservation.release().catch(()=>{});}
    return res.status(status).json(result||{ok:false,error:'Please contact our team before trying again.'});
   }catch{return res.status(502).json({ok:false,error:'Delivery could not be confirmed. Please contact our team before retrying.'});}
  };

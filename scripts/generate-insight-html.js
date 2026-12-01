@@ -189,6 +189,7 @@ function buildStaticArticleMarkup(data) {
     `<p>By ${escapeHtml(byline)}</p>`,
     excerpt ? `<p>${escapeHtml(excerpt)}</p>` : "",
     `<div>${bodyHtml}</div>`,
+    data.slug === "where-to-live-in-the-northside-gta-2026-guide-for-toronto-movers" ? '<section aria-label="Related relocation guide"><h2>Ready to explore what your next chapter could look like?</h2><p>Use our interactive Toronto movers guide to compare communities, choose what matters to you and request a personal NorthSide Move Analysis.</p><a href="/toronto-movers">Compare communities in our Toronto movers guide →</a></section>' : "",
     "</article>",
     "</main>",
   ].join("");
