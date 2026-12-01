@@ -1,3 +1,4 @@
+import TorontoMoversGuide from "../components/TorontoMoversGuide";
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { marked } from "marked";
@@ -1023,7 +1024,7 @@ export default function InsightPage() {
 
               <div className="space-y-12 lg:order-2">
                 {contentSequence.length > 0 && (
-                  <div className="insight-content">{contentSequence}</div>
+                  <><div className="insight-content">{contentSequence}</div>{canonicalSlug === "where-to-live-in-the-northside-gta-2026-guide-for-toronto-movers" && <TorontoMoversGuide variant="article" />}</>
                 )}
 
                 {insight.embeddedPolls?.length > 0 && (

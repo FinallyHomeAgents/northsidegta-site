@@ -85,6 +85,7 @@ function main() {
   const includeArchive = siteConfig.includeEventsArchiveInSitemap !== false
 
   const staticRoutes = [
+    { path: '/toronto-movers', changefreq: 'monthly', priority: '0.8' },
     { path: '/golf-course-living/', changefreq: 'monthly', priority: '0.8' },
     { path: '/uxbridge-golf-living/', changefreq: 'monthly', priority: '0.8' },
     { path: '/', changefreq: 'weekly', priority: '1.0' },

@@ -1,3 +1,4 @@
+import TorontoMoversGuide from "./components/TorontoMoversGuide";
 import React from "react";
 import DynamicMetaTags from "./components/seo/DynamicMetaTags";
 import HeaderShell from "./components/HeaderShell";
@@ -445,6 +446,7 @@ function CommunitiesPage() {
           </div>
         </section>
 
+        <TorontoMoversGuide variant="communities" />
         <section className="communities-final-cta" aria-labelledby="final-cta-heading">
           <div className="section-inner communities-final-cta__inner">
             <p className="section-eyebrow">Ready to compare towns?</p>
