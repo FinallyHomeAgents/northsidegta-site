@@ -1,3 +1,4 @@
+import HolidayGuide from './components/HolidayGuide'
 // src/CommunityPage.js
 import React from 'react'
 import { Helmet } from 'react-helmet-async'
@@ -480,6 +481,7 @@ export default function CommunityPage() {
               <h3 className="text-2xl font-semibold text-slate-900">Featured for NorthSide GTA</h3>
               <p className="text-sm text-slate-600">Guides, rankings, and premium ways to spotlight your community.</p>
             </header>
+            <HolidayGuide placement="community" />
             <CommunityStories />
           </div>
         </section>

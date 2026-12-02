@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/holiday-guide/2026",
+      "destination": "/holiday-guide/2026/",
+      "permanent": true
+    },
+    {
       "source": "/share-a-photo",
       "destination": "https://northside-community-photos.alert-shore-8036.chatgpt.site/",
       "statusCode": 307
@@ -222,6 +227,10 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/holiday-guide/2026/",
+      "destination": "/holiday-guide/2026/index.html"
+    },
     {
       "source": "/toronto-movers",
       "destination": "/toronto-movers/index.html"

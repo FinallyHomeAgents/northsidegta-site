@@ -1,0 +1,6 @@
+export const addDays=(iso,n)=>{const d=new Date(iso+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
+export function weekend(today){const day=new Date(today+'T12:00:00Z').getUTCDay();const start=addDays(today,day===0?-2:day===6?-1:(5-day+7)%7);return {start,end:addDays(start,2)}}
+export const ended=(event,today)=>(event.endDate||event.dates.at(-1))<today;
+export function calendar(event,date){if(!event.dates.includes(date))throw Error('Invalid event date');const esc=s=>s.replace(/\\/g,'\\\\').replace(/\n/g,'\\n').replace(/,/g,'\\,').replace(/;/g,'\\;');return ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//NorthSide GTA//Holiday Guide//EN','CALSCALE:GREGORIAN','BEGIN:VEVENT',`UID:${event.id}-${date}@northsidegta.ca`,'DTSTAMP:20261202T170000Z',`DTSTART;VALUE=DATE:${date.replaceAll('-','')}`,`DTEND;VALUE=DATE:${addDays(date,1).replaceAll('-','')}`,`SUMMARY:${esc(event.name)}`,`LOCATION:${esc(event.place+', '+event.town)}`,`DESCRIPTION:${esc('All-day planning reminder. Event time (Toronto): '+event.time+'. Confirm timing and availability: '+event.url)}`,`URL:${event.url}`,'END:VEVENT','END:VCALENDAR',''].map(foldLine).join('\r\n')}
+
+function foldLine(line){let out="",part="";const enc=new TextEncoder();for(const c of line){if(enc.encode(part+c).length>75){out+=part+"\r\n";part=" "}part+=c}return out+part}
