@@ -1,3 +1,4 @@
+import HolidayGuide from "./components/HolidayGuide";
 import TorontoMoversGuide from "./components/TorontoMoversGuide";
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link } from "react-router-dom";
@@ -226,6 +227,7 @@ export default function InsightsPage() {
 
       <main className="mx-auto w-full max-w-6xl px-4 pb-16 pt-8 sm:px-6 lg:px-8">
         <InsightsHero />
+        <HolidayGuide />
         <TorontoMoversGuide variant="featured" />
         <MinimalSearch value={query} onChange={setQuery} />
 
