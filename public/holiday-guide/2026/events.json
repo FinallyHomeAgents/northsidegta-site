@@ -392,5 +392,167 @@
     "img": "scene-2.svg",
     "priceType": "paid",
     "checked": "2026-12-02"
+  },
+  {
+    "id": "strange-christmas",
+    "town": "Newmarket",
+    "name": "A Very Strange Christmas Market",
+    "dates": [
+      "2026-12-05"
+    ],
+    "time": "2–6 pm",
+    "place": "The Spot · 1166 Gorham St #3",
+    "price": "Free market admission",
+    "priceType": "free",
+    "kind": "Markets",
+    "desc": "A Christmas market with a curious twist: independent makers and unusual gifts for the hard-to-buy-for people on your list.",
+    "note": "Market hours only. The organizer’s poster advertises a separate $20 afterparty, 8–11 pm; check suitability and availability directly.",
+    "url": "https://www.facebook.com/events/1166-gorham-st-3-newmarket-on-l3y-9c3/a-very-strange-christmas/1410173181278934/",
+    "checked": "2026-12-03",
+    "added": "2026-12-03",
+    "img": "scene-0.svg",
+    "sourceType": "Independent organizer"
+  },
+  {
+    "id": "swans-craft-show",
+    "town": "Newmarket",
+    "name": "An Olde Fashioned Christmas Craft Show",
+    "dates": [
+      "2026-12-05"
+    ],
+    "time": "10 am–4 pm",
+    "place": "Newmarket Community Centre & Lions Hall · 200 Doug Duncan Dr",
+    "price": "Check current admission details",
+    "priceType": "unknown",
+    "kind": "Markets",
+    "desc": "Handmade gifts, music and a visit from Santa at the Newmarket Swans Club’s community craft show.",
+    "note": "The organizer invites winter-wear donations and cards for soldiers and seniors. Use this current event listing: the old craft-show website is disconnected.",
+    "url": "https://www.eventbrite.com/e/newmarket-swans-club-presents-an-olde-fashioned-christmas-craft-show-tickets-2004826544162",
+    "checked": "2026-12-03",
+    "added": "2026-12-03",
+    "img": "scene-1.svg",
+    "sourceType": "Independent organizer"
+  },
+  {
+    "id": "hillary-family",
+    "town": "Aurora",
+    "name": "A Family Christmas at Hillary House",
+    "dates": [
+      "2026-12-13"
+    ],
+    "time": "10 am–4 pm",
+    "place": "Hillary House · 15372 Yonge St",
+    "price": "$5 per person",
+    "priceType": "paid",
+    "kind": "Santa",
+    "desc": "A cozy Christmas inside a historic Aurora home, with seasonal crafts, Santa and a festive treat.",
+    "note": "Presented by the Aurora Historical Society. Check booking availability before visiting.",
+    "url": "https://www.hillaryhouse.ca/",
+    "checked": "2026-12-03",
+    "added": "2026-12-03",
+    "img": "scene-2.svg",
+    "sourceType": "Independent organizer"
+  },
+  {
+    "id": "sharon-christmas",
+    "town": "East Gwillimbury",
+    "name": "Old Fashioned Christmas at Sharon Museum",
+    "dates": [
+      "2026-12-06"
+    ],
+    "time": "11 am–4 pm",
+    "place": "Sharon Museum and Gardens · 18974 Leslie St, Sharon",
+    "price": "Check admission & activity prices",
+    "priceType": "unknown",
+    "kind": "Seasonal",
+    "desc": "Explore a historic setting dressed for Christmas, with a vendor market, Santa, carriage rides and seasonal crafts.",
+    "note": "Activities may carry additional charges. Confirm individual activity times, weather arrangements and prices with the museum.",
+    "url": "https://www.sharonmuseumandgardens.ca/events-1/old-fashioned-christmas-2026",
+    "checked": "2026-12-03",
+    "added": "2026-12-03",
+    "img": "scene-3.svg",
+    "sourceType": "Independent organizer"
+  },
+  {
+    "id": "tindall-market",
+    "town": "Uxbridge",
+    "name": "Christmas Market at Tindall Farm",
+    "dates": [
+      "2026-12-05",
+      "2026-12-06"
+    ],
+    "time": "10 am–5 pm",
+    "place": "Tindall Farm · 13669 Regional Rd 1",
+    "price": "Admission price not stated",
+    "priceType": "unknown",
+    "kind": "Markets",
+    "desc": "Take your Christmas shopping into the countryside at the Leaskdale Loop’s market in an indoor heated greenhouse.",
+    "note": "These hours apply to the Tindall Farm market, not every business on the Leaskdale Loop. Confirm admission and accessibility with the organizer.",
+    "url": "https://www.leaskdaleloop.ca/",
+    "checked": "2026-12-03",
+    "added": "2026-12-03",
+    "img": "scene-4.svg",
+    "sourceType": "Independent organizer"
+  },
+  {
+    "id": "charlie-brown-jazz",
+    "town": "Stouffville",
+    "name": "A Charlie Brown Christmas · Glenn Paul Trio",
+    "dates": [
+      "2026-12-12"
+    ],
+    "time": "Doors 4 pm · music 5 pm",
+    "place": "Harmony Hall · 14663 Woodbine Ave, Vandorf",
+    "price": "Ticketed · check current price",
+    "priceType": "paid",
+    "kind": "Music",
+    "desc": "Hear the familiar Vince Guaraldi Christmas music performed live by a jazz trio in an intimate local hall.",
+    "note": "This is a musical tribute concert, not a screening or stage production. Check remaining tickets and venue policies before travel.",
+    "url": "https://harmonymusichall.ca/event/a-charlie-brown-christmas-2/",
+    "checked": "2026-12-03",
+    "added": "2026-12-03",
+    "img": "scene-5.svg",
+    "sourceType": "Independent organizer"
+  },
+  {
+    "id": "scugog-cider",
+    "town": "Scugog / Port Perry",
+    "name": "Christmas Shop · Cider Sippers",
+    "dates": [
+      "2026-12-12"
+    ],
+    "time": "10 am–3 pm",
+    "place": "Scugog Arts Space · 268 Queen St, Port Perry",
+    "price": "Admission price not stated",
+    "priceType": "unknown",
+    "kind": "Markets",
+    "desc": "Browse locally made art and thoughtful gifts during the Christmas Shop’s December Cider Sippers gathering.",
+    "note": "The Cider Sippers hours differ from regular gallery hours. Check the organizer for current details and any workshop charges.",
+    "url": "https://scugogarts.ca/news/calling-artists-be-part-of-our-2026-christmas-shop/",
+    "checked": "2026-12-03",
+    "added": "2026-12-03",
+    "img": "scene-6.svg",
+    "sourceType": "Independent organizer"
+  },
+  {
+    "id": "briars-nye",
+    "town": "Georgina",
+    "name": "New Year’s Eve Gala at The Briars",
+    "dates": [
+      "2026-12-31"
+    ],
+    "time": "6 pm–1 am on January 1",
+    "place": "The Briars Resort & Spa · 55 Hedge Rd, Jackson’s Point",
+    "price": "Adults $115 + service fee · other age rates",
+    "priceType": "paid",
+    "kind": "New Year’s",
+    "desc": "Make a night of it by Lake Simcoe: a New Year’s dinner, DJ dance party and midnight fireworks at The Briars.",
+    "note": "Early-bird pricing has ended. Check the booking page for taxes, service fees, age rates and availability. Fireworks remain subject to conditions.",
+    "url": "https://www.briars.ca/event-details/ring-in-2027-new-years-eve-gala-at-the-briars",
+    "checked": "2026-12-03",
+    "added": "2026-12-03",
+    "img": "scene-0.svg",
+    "sourceType": "Independent organizer",
+    "endDate": "2027-01-01"
   }
 ]
