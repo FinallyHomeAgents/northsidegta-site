@@ -73,6 +73,7 @@ import GeorginaRealtorPage from "./GeorginaRealtorPage";
 import EastGwillimburyRealtorPage from "./EastGwillimburyRealtorPage";
 import UxbridgeRealtorPage from "./UxbridgeRealtorPage";
 import NewmarketRealtorPage from "./NewmarketRealtorPage";
+import AuroraRealtorPage from "./AuroraRealtorPage";
 import StouffvilleRealtorPage from "./StouffvilleRealtorPage";
 import ScugogRealtorPage from "./ScugogRealtorPage";
 import UxbridgePage from "./UxbridgePage";
@@ -191,6 +192,7 @@ function App() {
           <Route path="/realtors/east-gwillimbury" element={<EastGwillimburyRealtorPage />} />
           <Route path="/realtors/uxbridge" element={<UxbridgeRealtorPage />} />
           <Route path="/realtors/newmarket" element={<NewmarketRealtorPage />} />
+          <Route path="/realtors/aurora" element={<AuroraRealtorPage />} />
           <Route path="/realtors/stouffville" element={<StouffvilleRealtorPage />} />
           <Route path="/realtors/scugog" element={<ScugogRealtorPage />} />
           <Route path="/communities/georgina" element={<GeorginaPage />} />

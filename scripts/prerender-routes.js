@@ -51,6 +51,7 @@ const routeModules = {
   "/realtors/east-gwillimbury": "../src/EastGwillimburyRealtorPage",
   "/realtors/uxbridge": "../src/UxbridgeRealtorPage",
   "/realtors/newmarket": "../src/NewmarketRealtorPage",
+  "/realtors/aurora": "../src/AuroraRealtorPage",
   "/realtors/stouffville": "../src/StouffvilleRealtorPage",
   "/realtors/scugog": "../src/ScugogRealtorPage",
   "/communities/georgina": "../src/GeorginaPage",

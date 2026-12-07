@@ -711,6 +711,19 @@ const SEO_REMEDIATION_ROUTE_META_CONFIGS = [
     }),
   },
   {
+    route: "/realtors/aurora",
+    meta: routeMeta({
+      route: "/realtors/aurora",
+      title: "Aurora Real Estate Agents | Finally Home Agents",
+      description: "Buy or sell in Aurora with Matthew Mulhall and Landon Mulhall. Compare neighbourhoods near Aurora GO and get a local home value opinion.",
+      image: `${SITE_URL}/assets/realtors/aurora-hillary-house.jpg`,
+      imageAlt: "Hillary House and its grounds on Yonge Street in Aurora, Ontario",
+      robots: realtorRoutes.some(({ path, status }) => path === "/realtors/aurora" && status === "published") ? "index, follow" : "noindex, nofollow",
+      serviceType: "Buyer and seller representation in Aurora",
+      town: "Aurora",
+    }),
+  },
+  {
     route: "/realtors/stouffville",
     meta: routeMeta({
       route: "/realtors/stouffville",
