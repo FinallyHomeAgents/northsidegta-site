@@ -23,5 +23,10 @@
     "path": "/realtors/scugog",
     "status": "published",
     "town": "Scugog"
+  },
+  {
+    "path": "/realtors/stouffville",
+    "status": "published",
+    "town": "Stouffville"
   }
 ]

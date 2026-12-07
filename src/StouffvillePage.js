@@ -240,6 +240,7 @@ ${townAgentHtml("stouffville", "Stouffville")}
         <p style="font-size:14px;color:var(--ink2);line-height:1.8;">Stouffville has evolved from a quiet village into one of York Region's most active growth communities. For buyers who want newer construction, strong schools, and GO Train access without the Aurora price premium, it is a practical option — particularly for families relocating from Markham or Toronto's east end.</p>
         <div style="margin-top:14px;display:flex;gap:6px;flex-wrap:wrap;">
           <a href="#contact" class="btn-primary" style="font-size:13px;padding:10px 20px;">Get local guidance</a>
+          <a href="/realtors/stouffville" class="btn-secondary" style="font-size:13px;padding:9px 18px;">Meet your Stouffville real estate agents</a>
           <a href="https://northsidegta.ca/neighbourhood-guide" class="btn-secondary" style="font-size:13px;padding:9px 18px;">Compare all towns</a>
         </div>
       </div>
