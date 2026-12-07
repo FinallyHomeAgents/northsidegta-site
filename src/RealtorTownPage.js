@@ -73,7 +73,7 @@ export default function RealtorTownPage({ content = georgina }) {
           <div className="gr-wrap gr-hero-copy">
             <nav aria-label="Breadcrumb"><Link to="/">NorthSide GTA</Link><span aria-hidden="true"> / </span><span aria-current="page">{name} Realtors</span></nav>
             <p className="gr-label">Finally Home Agents · {name}, Ontario</p>
-            <h1>Your {name} real estate agents</h1>
+            <h1>{content.heroHeading || `Your ${name} real estate agents`}</h1>
             <p>{content.intro}</p>
             <div className="gr-actions">
               <a className="gr-button" href={`#${buyAnchor}`} onClick={() => trackCta("hero_buy")}>I’m buying</a>
@@ -90,6 +90,12 @@ export default function RealtorTownPage({ content = georgina }) {
           </div>
         </section>
 
+        {content.photoCredit && (
+          <p className="gr-wrap gr-note" style={{ paddingTop: 12 }}>
+            Photo: <a href={content.photoCredit.source}>{content.photoCredit.author}</a> ·{" "}
+            <a href={content.photoCredit.licenseUrl}>{content.photoCredit.license}</a>
+          </p>
+        )}
         <section className="gr-wrap gr-section gr-grid gr-team">
           <img src="/assets/realtors/finally-home-agents-team-portrait.jpg" alt="Matthew Mulhall and Landon Mulhall of Finally Home Agents" loading="lazy" />
           <div>
@@ -154,9 +160,24 @@ export default function RealtorTownPage({ content = georgina }) {
                 <article key={name}><h3>{name}</h3><p>{detail}</p></article>
               ))}
             </div>
-            <Link className="gr-text-link" to={`/moving-to-${slug}-from-toronto`}>Read the Toronto-to-{name} moving guide</Link>
+            <Link className="gr-text-link" to={content.movingGuidePath || `/moving-to-${slug}-from-toronto`}>
+              {content.movingGuideLabel || `Read the Toronto-to-${name} moving guide`}
+            </Link>
           </div>
         </section>
+
+        {content.comparison && (
+          <section className="gr-wrap gr-section">
+            <h2>{content.comparison.heading}</h2>
+            <p>{content.comparison.intro}</p>
+            <div className="gr-grid gr-market-context">
+              {content.comparison.options.map(([town, detail]) => (
+                <article key={town}><h3>{town}</h3><p>{detail}</p></article>
+              ))}
+            </div>
+            <Link className="gr-text-link" to={content.comparison.href}>{content.comparison.link}</Link>
+          </section>
+        )}
 
         <section className="gr-wrap gr-section gr-grid">
           <article>

@@ -240,6 +240,7 @@ ${townAgentHtml("scugog", "Scugog")}
         <p style="font-size:14px;color:var(--ink2);line-height:1.8;">Scugog is a deliberate choice. Buyers who move here are typically not compromising — they are choosing Port Perry's character, Lake Scugog's waterfront, and a pace that the closer suburbs cannot offer. The commute trade-off is real and should be factored into any decision. The heritage property stock, particularly on and near Main Street, is irreplaceable.</p>
         <div style="margin-top:14px;display:flex;gap:6px;flex-wrap:wrap;">
           <a href="#contact" class="btn-primary" style="font-size:13px;padding:10px 20px;">Get local guidance</a>
+          <a href="/realtors/scugog" class="btn-secondary" style="font-size:13px;padding:9px 18px;">Meet your Port Perry and Scugog real estate agents</a>
           <a href="https://northsidegta.ca/neighbourhood-guide" class="btn-secondary" style="font-size:13px;padding:9px 18px;">Compare all towns</a>
         </div>
       </div>

@@ -18,5 +18,10 @@
     "path": "/realtors/newmarket",
     "status": "published",
     "town": "Newmarket"
+  },
+  {
+    "path": "/realtors/scugog",
+    "status": "published",
+    "town": "Scugog"
   }
 ]
