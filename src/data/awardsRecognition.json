@@ -13,7 +13,7 @@
       "verificationSource": "Confirmed by the issuing brokerage, as reported by Matthew Mulhall on December 7, 2026",
       "supportingDocumentation": null,
       "approvedArtwork": null,
-      "applicablePages": ["/agents/matthew-mulhall", "/realtors/georgina", "/realtors/east-gwillimbury", "/realtors/uxbridge", "/realtors/newmarket"]
+      "applicablePages": ["/agents/matthew-mulhall", "/realtors/georgina", "/realtors/east-gwillimbury", "/realtors/uxbridge", "/realtors/newmarket", "/realtors/scugog"]
     },
     {
       "id": "matthew-mulhall-homelife-optimum-volume-2024",
@@ -27,7 +27,7 @@
       "verificationSource": "Confirmed by the issuing brokerage, as reported by Matthew Mulhall on December 7, 2026",
       "supportingDocumentation": null,
       "approvedArtwork": null,
-      "applicablePages": ["/agents/matthew-mulhall", "/realtors/georgina", "/realtors/east-gwillimbury", "/realtors/uxbridge", "/realtors/newmarket"]
+      "applicablePages": ["/agents/matthew-mulhall", "/realtors/georgina", "/realtors/east-gwillimbury", "/realtors/uxbridge", "/realtors/newmarket", "/realtors/scugog"]
     },
     {
       "id": "matthew-mulhall-homelife-optimum-volume-2025",
@@ -41,7 +41,7 @@
       "verificationSource": "Confirmed by the issuing brokerage, as reported by Matthew Mulhall on December 7, 2026",
       "supportingDocumentation": null,
       "approvedArtwork": null,
-      "applicablePages": ["/agents/matthew-mulhall", "/realtors/georgina", "/realtors/east-gwillimbury", "/realtors/uxbridge", "/realtors/newmarket"]
+      "applicablePages": ["/agents/matthew-mulhall", "/realtors/georgina", "/realtors/east-gwillimbury", "/realtors/uxbridge", "/realtors/newmarket", "/realtors/scugog"]
     }
   ]
 }
