@@ -20,6 +20,7 @@ export default function SmartContactForm({
   sourceLabel = "Contact page",
   sourceRoute = trackingRoute,
   initialIntent = "buy",
+  realtorTown,
 }) {
   const [intent, setIntent] = useState(initialIntent);
   const [name, setName] = useState("");
@@ -106,6 +107,10 @@ export default function SmartContactForm({
       if (email) payload.append("email", email);
       if (phone) payload.append("phone", phone);
       payload.append("intent", intent);
+      if (realtorTown) {
+        const inquiryType = { buy: "buyer", sell: "seller", browse: "real estate" }[intent];
+        payload.append("subject", `NorthSide GTA | ${realtorTown} ${inquiryType} inquiry`);
+      }
       if (message) payload.append("message", message);
       payload.append("source_page", sourceLabel);
       payload.append("source_route", sourceRoute);

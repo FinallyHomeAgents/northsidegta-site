@@ -13,5 +13,10 @@
     "path": "/realtors/uxbridge",
     "status": "published",
     "town": "Uxbridge"
+  },
+  {
+    "path": "/realtors/newmarket",
+    "status": "published",
+    "town": "Newmarket"
   }
 ]
