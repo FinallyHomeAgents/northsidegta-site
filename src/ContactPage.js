@@ -1,5 +1,6 @@
 import { submitWebsiteInquiry } from "./lib/submitWebsiteInquiry";
-import React, { useMemo, useRef, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
+import { useLocation } from "react-router-dom";
 import HeaderShell from "./components/HeaderShell";
 import SmartContactForm from "./components/contact/SmartContactForm";
 import Button from "./components/ui/Button";
@@ -25,6 +26,18 @@ function ContactPageV2() {
   const channels = useContactChannels(config);
   const formRef = useRef(null);
   const formSectionRef = useRef(null);
+
+  const { search, hash } = useLocation();
+  const params = new URLSearchParams(search);
+  const requestedIntent = params.get("intent");
+  const georginaIntent = params.get("from") === "georgina-realtor" &&
+    (requestedIntent === "buy" || requestedIntent === "sell") ? requestedIntent : null;
+
+  useEffect(() => {
+    if (georginaIntent && hash === "#contact-form") {
+      formSectionRef.current?.scrollIntoView({ block: "start" });
+    }
+  }, [georginaIntent, hash]);
 
   const whatsappChannel = useMemo(
     () => channels.find((item) => item.key === "whatsapp"),
@@ -126,7 +139,11 @@ function ContactPageV2() {
                   className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-emerald-400 via-emerald-500 to-emerald-600"
                 />
                 <SmartContactForm
+                  key={georginaIntent || "default"}
                   config={config}
+                  initialIntent={georginaIntent || "buy"}
+                  sourceLabel={georginaIntent ? "Georgina Realtor landing page" : undefined}
+                  sourceRoute={georginaIntent ? "/realtors/georgina" : undefined}
                   formRef={formRef}
                   whatsappChannel={whatsappChannel}
                 />

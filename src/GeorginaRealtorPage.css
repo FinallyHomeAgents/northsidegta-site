@@ -1,0 +1,81 @@
+.georgina-realtor {
+  --gr-ink: #183326;
+  --gr-green: #244b37;
+  --gr-paper: #fbfaf6;
+  --gr-tint: #eef1e8;
+  --gr-line: #cbd3c6;
+  color: var(--gr-ink);
+  background: var(--gr-paper);
+  line-height: 1.65;
+}
+
+.georgina-realtor .gr-wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+.georgina-realtor .gr-section { padding-block: clamp(44px, 7vw, 94px); }
+.georgina-realtor .gr-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(24px, 5vw, 72px); }
+.georgina-realtor .gr-tint { background: var(--gr-tint); }
+.georgina-realtor h1,
+.georgina-realtor h2 { font-family: Georgia, serif; font-weight: 500; letter-spacing: -.045em; line-height: 1.06; }
+.georgina-realtor h1 { font-size: clamp(47px, 7.6vw, 96px); max-width: 820px; }
+.georgina-realtor h2 { font-size: clamp(32px, 4.2vw, 54px); margin-bottom: 18px; }
+.georgina-realtor h3 { font-size: 1.15rem; font-weight: 700; }
+.georgina-realtor p { margin: 0 0 14px; }
+.georgina-realtor .gr-label { font-size: .76rem; font-weight: 700; letter-spacing: .11em; text-transform: uppercase; }
+
+.georgina-realtor .gr-hero { position: relative; isolation: isolate; color: white; background: var(--gr-ink); }
+.georgina-realtor .gr-hero > img,
+.georgina-realtor .gr-hero::after { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
+.georgina-realtor .gr-hero > img { object-fit: cover; object-position: center 48%; }
+.georgina-realtor .gr-hero::after { content: ""; background: linear-gradient(95deg, #10291ff2, #10291fd4 44%, #10291f50); }
+.georgina-realtor .gr-hero-copy { padding-block: 28px clamp(34px, 5vw, 64px); }
+.georgina-realtor .gr-hero nav { font-size: .81rem; margin-bottom: clamp(22px, 4vw, 52px); }
+.georgina-realtor .gr-hero h1 + p { max-width: 555px; margin-top: 20px; font-size: clamp(1rem, 1.6vw, 1.2rem); }
+.georgina-realtor .gr-actions { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; margin-top: 24px; }
+.georgina-realtor .gr-button { display: inline-flex; justify-content: center; align-items: center; min-height: 48px; padding: 10px 22px; border: 1px solid transparent; border-radius: 6px; background: var(--gr-green); color: #fff; font-weight: 700; text-decoration: none; }
+.georgina-realtor .gr-hero .gr-button { background: #f8f5e9; color: var(--gr-ink); }
+.georgina-realtor .gr-hero .gr-button-outline { color: #fff; background: #10291f60; border-color: #fff; }
+.georgina-realtor .gr-button:hover { filter: brightness(.9); }
+.georgina-realtor a:focus-visible,
+.georgina-realtor summary:focus-visible { outline: 3px solid #ac6c20; outline-offset: 4px; }
+
+.georgina-realtor .gr-award { display: grid; width: fit-content; gap: 3px; margin-top: 24px; padding: 7px 0 7px 15px; border-left: 2px solid #d6b77d; color: #f7f0e2; font-size: .85rem; line-height: 1.4; }
+.georgina-realtor .gr-award strong { color: #fff8eb; font-family: Georgia, serif; font-size: clamp(1.05rem, 2.2vw, 1.45rem); font-weight: 500; }
+.georgina-realtor .gr-team { align-items: center; }
+.georgina-realtor .gr-team img { width: 100%; aspect-ratio: 5 / 4; object-fit: cover; object-position: center 28%; border-radius: 10px; }
+.georgina-realtor .gr-team-links { display: grid; gap: 6px; margin-block: 18px; }
+.georgina-realtor .gr-team-links a,
+.georgina-realtor .gr-text-link,
+.georgina-realtor nav a { text-decoration: underline; text-underline-offset: 3px; font-weight: 650; }
+.georgina-realtor .gr-card { display: flex; flex-direction: column; align-items: flex-start; padding: clamp(22px, 4vw, 42px); border: 1px solid var(--gr-line); border-radius: 10px; background: var(--gr-paper); scroll-margin-top: 110px; }
+.georgina-realtor .gr-card .gr-button { margin-top: auto; }
+.georgina-realtor .gr-card .gr-text-link { margin-top: 14px; }
+.georgina-realtor .gr-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-block: 24px 14px; }
+.georgina-realtor .gr-stats div { display: flex; flex-direction: column-reverse; padding-top: 12px; border-top: 1px solid var(--gr-line); }
+.georgina-realtor .gr-stats dd { margin: 0; font-size: clamp(22px, 4.4vw, 55px); font-family: Georgia, serif; }
+.georgina-realtor .gr-note { font-size: .87rem; color: #45604f; }
+.georgina-realtor .gr-neighbourhoods { gap: 18px 46px; margin-block: 26px 10px; }
+.georgina-realtor .gr-neighbourhoods article,
+.georgina-realtor figure { border-top: 1px solid var(--gr-line); padding-top: 12px; }
+.georgina-realtor figure { margin: 15px 0 0; }
+.georgina-realtor blockquote { margin: 0; }
+.georgina-realtor figcaption { margin-top: 4px; font-size: .88rem; font-weight: 700; }
+.georgina-realtor .gr-faq details { border-top: 1px solid var(--gr-line); padding-block: 13px; }
+.georgina-realtor summary { font-weight: 700; cursor: pointer; }
+.georgina-realtor details p { max-width: 70ch; margin: 8px 0 0; }
+.georgina-realtor .gr-close { text-align: center; }
+.georgina-realtor .gr-close .gr-actions { justify-content: center; }
+
+@media (max-width: 650px) {
+  .georgina-realtor .gr-wrap { width: calc(100% - 36px); }
+  .georgina-realtor .gr-grid { grid-template-columns: 1fr; }
+  .georgina-realtor h1 { font-size: clamp(36px, 10vw, 54px); }
+  .georgina-realtor .gr-hero-copy { padding-block: 18px 28px; }
+  .georgina-realtor .gr-award { margin-top: 18px; }
+  .georgina-realtor .gr-hero > img { object-position: 59% center; }
+  .georgina-realtor .gr-hero::after { background: linear-gradient(95deg, #10291fee, #10291fb8); }
+  .georgina-realtor .gr-stats { gap: 10px; font-size: .82rem; }
+}
+
+
+.georgina-realtor .gr-review-link { display: inline-block; margin-top: 15px; color: #fff8eb; font-size: .86rem; text-decoration: underline; text-underline-offset: 3px; }
+.georgina-realtor .gr-market-context { margin-block: 26px 12px; }
+.georgina-realtor .gr-market-context article { padding-top: 12px; border-top: 1px solid var(--gr-line); }

@@ -10,6 +10,7 @@ const eventsDir = path.join(publicDir, 'data', 'events')
 const collectionsDir = path.join(publicDir, 'data', 'collections')
 const townsPath = path.join(rootDir, 'src', 'towns.json')
 const siteConfigPath = path.join(rootDir, 'config', 'site.json')
+const realtorRoutes = require('../src/data/realtorRoutes.json')
 const { loadPublishedInsights } = require('./utils/publishedInsights')
 const { loadPublicCollections } = require('./utils/publicCollections')
 
@@ -115,6 +116,10 @@ function main() {
     { path: '/neighbourhood-guide', changefreq: 'monthly', priority: '0.8' },
     { path: '/life/', changefreq: 'weekly', priority: '0.7' },
   ]
+
+  for (const { path, status } of realtorRoutes) {
+    if (status === 'published') staticRoutes.push({ path, changefreq: 'monthly', priority: '0.8' })
+  }
 
   if (includeArchive) {
     staticRoutes.push({ path: '/events/archive', changefreq: 'weekly', priority: '0.5' })

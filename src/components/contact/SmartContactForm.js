@@ -18,8 +18,10 @@ export default function SmartContactForm({
   whatsappChannel,
   trackingRoute = "/contact",
   sourceLabel = "Contact page",
+  sourceRoute = trackingRoute,
+  initialIntent = "buy",
 }) {
-  const [intent, setIntent] = useState("buy");
+  const [intent, setIntent] = useState(initialIntent);
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
@@ -106,7 +108,7 @@ export default function SmartContactForm({
       payload.append("intent", intent);
       if (message) payload.append("message", message);
       payload.append("source_page", sourceLabel);
-      payload.append("source_route", trackingRoute);
+      payload.append("source_route", sourceRoute);
       if (intent === "buy" && buyerOptIn) {
         payload.append("wantListings", "Yes");
       }
@@ -136,6 +138,7 @@ export default function SmartContactForm({
       trackEvent("contact_form_submit", {
         route: trackingRoute,
         buyer_or_seller: intent,
+        source_route: sourceRoute,
         opted_home_value: intent === "sell" && sellerOptIn,
         opted_daily_listings: intent === "buy" && buyerOptIn,
         provided_email: Boolean(email),

@@ -241,6 +241,7 @@ ${townAgentHtml("georgina", "Georgina")}
         <p style="font-size:14px;color:var(--ink2);line-height:1.8;">Georgina is a strong option for buyers who want more space, waterfront access, or a different pace — and who are comfortable with the commute trade-off. Market conditions and negotiating room vary by neighbourhood, property type, and whether a home is on the waterfront.</p>
         <div style="margin-top:14px;display:flex;gap:6px;flex-wrap:wrap;">
           <a href="#contact" class="btn-primary" style="font-size:13px;padding:10px 20px;">Get local guidance</a>
+          <a href="/realtors/georgina" class="btn-secondary" style="font-size:13px;padding:9px 18px;">Meet your Georgina real estate agents</a>
           <a href="https://northsidegta.ca/neighbourhood-guide" class="btn-secondary" style="font-size:13px;padding:9px 18px;">Compare all towns</a>
         </div>
       </div>
