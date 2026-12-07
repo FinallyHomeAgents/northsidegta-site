@@ -8,5 +8,10 @@
     "path": "/realtors/east-gwillimbury",
     "status": "published",
     "town": "East Gwillimbury"
+  },
+  {
+    "path": "/realtors/uxbridge",
+    "status": "published",
+    "town": "Uxbridge"
   }
 ]

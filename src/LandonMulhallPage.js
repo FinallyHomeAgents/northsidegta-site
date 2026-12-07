@@ -249,6 +249,7 @@ export default function LandonMulhallPage() {
               <p className="mt-5 text-3xl font-semibold tracking-tight text-[#153722]">Uxbridge</p>
               <h2 className="mt-2 text-lg font-semibold text-[#153722]">Local roots</h2>
               <p className="mt-3 leading-7 text-slate-600">Raised in Uxbridge and now living in East Gwillimbury, with first-hand perspective on life north of Toronto.</p>
+              <Link to="/realtors/uxbridge" className="mt-3 inline-block font-semibold text-emerald-900 underline underline-offset-4">Buying or selling in Uxbridge</Link>
             </article>
             <article className="rounded-[1.75rem] border border-[#dbe4d5] bg-[#f8faf5] p-7">
               <Compass className="h-7 w-7 text-[#32610e]" aria-hidden="true" />

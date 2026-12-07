@@ -79,3 +79,6 @@
 .georgina-realtor .gr-review-link { display: inline-block; margin-top: 15px; color: #fff8eb; font-size: .86rem; text-decoration: underline; text-underline-offset: 3px; }
 .georgina-realtor .gr-market-context { margin-block: 26px 12px; }
 .georgina-realtor .gr-market-context article { padding-top: 12px; border-top: 1px solid var(--gr-line); }
+
+.georgina-realtor .gr-local-photo { margin: 0; padding: 0; border: 0; }
+.georgina-realtor .gr-local-photo img { aspect-ratio: 4 / 3; object-position: center; }

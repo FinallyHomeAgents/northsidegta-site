@@ -168,11 +168,31 @@ export default function RealtorTownPage({ content = georgina }) {
           <article>
             <p className="gr-label">Google reviews · Finally Home Agents</p>
             <h2>What clients say</h2>
-            {GOOGLE_REVIEWS.filter(({ name }) => content.reviewNames.includes(name)).map(({ name, quote }) => (
-              <figure key={name}><blockquote>{quote}</blockquote><figcaption>{name}</figcaption></figure>
-            ))}
+            {[...(content.localReviews || []), ...GOOGLE_REVIEWS.filter(({ name }) => content.reviewNames.includes(name))]
+              .map(({ name, quote, detail }) => (
+                <figure key={name}>
+                  <blockquote>{quote}</blockquote>
+                  <figcaption>{name}{detail && ` · ${detail}`}</figcaption>
+                </figure>
+              ))}
           </article>
         </section>
+
+        {content.localWork && (
+          <section className="gr-wrap gr-section gr-grid gr-team" aria-label={`Our work in ${name}`}>
+            <figure className="gr-local-photo">
+              <img src={content.localWork.photo} alt={content.localWork.photoAlt} loading="lazy" />
+              <figcaption>{content.localWork.photoCaption}</figcaption>
+            </figure>
+            <div>
+              <h2>{content.localWork.eventHeading}</h2>
+              <p>{content.localWork.eventCopy}</p>
+              <h3>{content.localWork.propertyHeading}</h3>
+              <p>{content.localWork.propertyCopy}</p>
+              <a className="gr-text-link" href={content.localWork.propertyHref} target="_blank" rel="noreferrer">Watch the property tour</a>
+            </div>
+          </section>
+        )}
 
         <section className="gr-tint">
           <div className="gr-wrap gr-section gr-faq">
