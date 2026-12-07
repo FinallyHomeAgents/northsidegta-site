@@ -1,3 +1,4 @@
+const { schemaAwards } = require("../matthewVolumeAwards");
 const SITE_URL = "https://northsidegta.ca";
 const PROFILE_PATH = "/agents/matthew-mulhall";
 const PROFILE_URL = `${SITE_URL}${PROFILE_PATH}`;
@@ -128,11 +129,7 @@ function buildMatthewProfileSchema() {
           "Real estate marketing",
           ...serviceAreas.map(([name]) => `${name} real estate`),
         ],
-        award: [
-          "#1 Individual Agent at HomeLife Optimum Realty, 2023",
-          "#1 Individual Agent at HomeLife Optimum Realty, 2024",
-          "#1 Individual Agent at HomeLife Optimum Realty, 2025",
-        ],
+        award: schemaAwards,
         mainEntityOfPage: { "@id": `${PROFILE_URL}#profile-page` },
       }),
       {

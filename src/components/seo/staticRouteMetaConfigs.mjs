@@ -1,3 +1,4 @@
+import realtorRoutes from "../../data/realtorRoutes.json" with { type: "json" };
 import { BUYERS_SCHEMA, BUYERS_SEO } from "./buyersSchema.mjs";
 import sellersSchemaModule from "../../lib/structuredData/sellersPage.js";
 import movingGuideContentModule from "../../content/movingFromToronto/georgina.js";
@@ -7,6 +8,7 @@ import newmarketMovingGuideModule from "../../content/movingFromToronto/newmarke
 import auroraMovingGuideModule from "../../content/movingFromToronto/aurora.js";
 import stouffvilleMovingGuideModule from "../../content/movingFromToronto/stouffville.js";
 import scugogMovingGuideModule from "../../content/movingFromToronto/scugog.js";
+import volumeAwards from "../../lib/matthewVolumeAwards.js";
 import matthewProfileSchemaModule from "../../lib/structuredData/matthewProfile.js";
 import landonProfileSchemaModule from "../../lib/structuredData/landonProfile.js";
 
@@ -240,18 +242,18 @@ const STATIC_ROUTE_META_CONFIGS = [
     route: "/listings/5670-thomas-drive-baldwin",
     meta: {
       route: "/listings/5670-thomas-drive-baldwin",
-      documentTitle: "5670 Thomas Drive, Baldwin ON | Detached Bungalow for Sale",
-      title: "5670 Thomas Drive, Baldwin ON | Detached Bungalow for Sale",
+      documentTitle: "5670 Thomas Drive, Baldwin ON | Sold | Finally Home Agents",
+      title: "5670 Thomas Drive, Baldwin ON | Sold | Finally Home Agents",
       description:
-        "Explore 5670 Thomas Drive in Baldwin, Georgina. View the walkthrough video, photos, floor plans, listing details, and request a showing with Finally Home Agents.",
+        "5670 Thomas Drive in Baldwin, Georgina has sold. Explore the detached bungalow’s photos, floor plans and walkthrough from Finally Home Agents.",
       canonicalUrl: "https://northsidegta.ca/listings/5670-thomas-drive-baldwin",
       ogType: "website",
       ogImage: "https://northsidegta.ca/Images/5670-thomas-drive-og.jpg",
       ogImageAlt: "5670 Thomas Drive in Baldwin, Georgina",
       twitterCard: "summary_large_image",
-      twitterTitle: "5670 Thomas Drive, Baldwin ON | Detached Bungalow for Sale",
+      twitterTitle: "5670 Thomas Drive, Baldwin ON | Sold | Finally Home Agents",
       twitterDescription:
-        "Explore 5670 Thomas Drive in Baldwin, Georgina. View the walkthrough video, photos, floor plans, listing details, and request a showing with Finally Home Agents.",
+        "5670 Thomas Drive in Baldwin, Georgina has sold. Explore the detached bungalow’s photos, floor plans and walkthrough from Finally Home Agents.",
       twitterImage: "https://northsidegta.ca/Images/5670-thomas-drive-og.jpg",
       twitterImageAlt: "5670 Thomas Drive in Baldwin, Georgina",
       siteName: "NorthSide GTA",
@@ -527,6 +529,15 @@ function makePageSchema({ path, title, description, pageType = "WebPage", image,
       description,
     });
   }
+  if (path === "/realtors/georgina") {
+    graph.push({
+      "@type": "Person",
+      "@id": `${SITE_URL}/#matthew-mulhall`,
+      name: volumeAwards.recipient,
+      url: `${SITE_URL}/agents/matthew-mulhall`,
+      award: volumeAwards.schemaAwards,
+    });
+  }
   if (town) {
     graph.push({
       "@type": "Place",
@@ -639,6 +650,19 @@ const SEO_REMEDIATION_ROUTE_META_CONFIGS = [
     })(),
   },
   { route: "/good-good", meta: routeMeta({ route: "/good-good", title: "GOOD GOOD Business Network | Mill Run", description: "Launching early 2027 at Mill Run. Apply for founding membership in GOOD GOOD, a private business network built around trusted introductions and shared expertise.", image: `${SITE_URL}/Images/good-good-logo-2027.png`, imageAlt: "GOOD GOOD Business Network — Good business goes both ways. Launching early 2027 at Mill Run.", robots: "index, follow" }) },
+  {
+    route: "/realtors/georgina",
+    meta: routeMeta({
+      route: "/realtors/georgina",
+      title: "Georgina Real Estate Agents | Finally Home Agents",
+      description: "Buying or selling in Georgina or Keswick? Meet Matthew Mulhall and Landon Mulhall, request a buyer consultation or get a local home value opinion.",
+      image: `${SITE_URL}/uploads/insights/georgina-keswick-lakefront-aerial-2026.jpg`,
+      imageAlt: "Aerial view of Keswick along the Lake Simcoe shoreline in Georgina",
+      robots: realtorRoutes.some(({ path, status }) => path === "/realtors/georgina" && status === "published") ? "index, follow" : "noindex, nofollow",
+      serviceType: "Buyer and seller representation in Georgina",
+      town: "Georgina",
+    }),
+  },
   { route: "/homeanalysis", meta: routeMeta({ route: "/homeanalysis", title: "Get a Home Value Opinion | NorthSide GTA | Finally Home Agents", description: "Find out what your home in Aurora, Newmarket, Stouffville, Uxbridge, Georgina, East Gwillimbury, or Scugog could sell for today.", image: SELLERS_IMAGE, serviceType: "Home value opinion" }) },
   { route: "/neighbourhood-guide", meta: routeMeta({ route: "/neighbourhood-guide", title: "NorthSide GTA Neighbourhood Guide | Finally Home Agents", description: "Compare home prices, commute times, schools, lifestyle, and local favourites across Aurora, Newmarket, Stouffville, East Gwillimbury, Georgina, Uxbridge, and Scugog.", image: HOME_IMAGE, pageType: "CollectionPage", collectionItems: COMMUNITY_ITEMS }) },
   { route: "/sign", meta: routeMeta({ route: "/sign", title: "Work With Finally Home Agents | NorthSide GTA", description: "Share your buying or selling goals with Finally Home Agents for NorthSide GTA real estate guidance.", image: SELLERS_IMAGE, robots: "noindex, follow", serviceType: "Real estate consultation" }) },

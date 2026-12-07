@@ -19,6 +19,7 @@ import {
 } from "lucide-react";
 
 import Footer from "./Footer";
+import volumeAwards from "./lib/matthewVolumeAwards";
 import HeaderShell from "./components/HeaderShell";
 import SmartContactForm from "./components/contact/SmartContactForm";
 import { useContactChannels, useContactConfig } from "./components/contact/contactConfig";
@@ -172,7 +173,6 @@ export default function MatthewMulhallPage() {
 
               <div className="mt-8 flex flex-wrap gap-3 text-sm font-medium text-emerald-50">
                 <span className="rounded-full border border-white/15 bg-white/10 px-4 py-2 backdrop-blur">Licensed since 2009</span>
-                <span className="rounded-full border border-white/15 bg-white/10 px-4 py-2 backdrop-blur">#1 Individual Agent · 2023–2025</span>
                 <span className="rounded-full border border-white/15 bg-white/10 px-4 py-2 backdrop-blur">Keswick local</span>
               </div>
 
@@ -215,7 +215,7 @@ export default function MatthewMulhallPage() {
                   <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#dff2ba]">
                     <Trophy className="h-5 w-5" aria-hidden="true" />
                   </span>
-                  <p className="text-sm font-semibold leading-snug">HomeLife Optimum Realty’s #1 individual agent for three consecutive years</p>
+                  <p className="text-sm font-semibold leading-snug">{volumeAwards.heading}<br /><span className="font-normal">{volumeAwards.issuer}</span></p>
                 </div>
               </div>
             </div>
@@ -248,9 +248,9 @@ export default function MatthewMulhallPage() {
           <div className="mx-auto grid max-w-6xl gap-8 md:grid-cols-3">
             <article className="rounded-[1.75rem] border border-[#dbe4d5] bg-[#f8faf5] p-7">
               <Award className="h-7 w-7 text-[#32610e]" aria-hidden="true" />
-              <p className="mt-5 text-3xl font-semibold tracking-tight text-[#153722]">2023 · 2024 · 2025</p>
-              <h2 className="mt-2 text-lg font-semibold text-[#153722]">#1 Individual Agent</h2>
-              <p className="mt-3 leading-7 text-slate-600">Awarded by HomeLife Optimum Realty for three consecutive years.</p>
+              <p className="mt-5 text-3xl font-semibold tracking-tight text-[#153722]">{volumeAwards.yearsLabel}</p>
+              <h2 className="mt-2 text-lg font-semibold text-[#153722]">{volumeAwards.name}</h2>
+              <p className="mt-3 leading-7 text-slate-600">Awarded by {volumeAwards.issuer} for three consecutive years.</p>
             </article>
             <article className="rounded-[1.75rem] border border-[#dbe4d5] bg-[#f8faf5] p-7">
               <Compass className="h-7 w-7 text-[#32610e]" aria-hidden="true" />
