@@ -711,6 +711,19 @@ const SEO_REMEDIATION_ROUTE_META_CONFIGS = [
     }),
   },
   {
+    route: "/realtors/stouffville",
+    meta: routeMeta({
+      route: "/realtors/stouffville",
+      title: "Stouffville Real Estate Agents | Finally Home Agents",
+      description: "Buying or selling in Stouffville? Work with Matthew Mulhall and Landon Mulhall for neighbourhood guidance, comparable sales and a plan for your move.",
+      image: `${SITE_URL}/assets/realtors/stouffville-main-street.jpg`,
+      imageAlt: "Main Street in downtown Stouffville, Ontario",
+      robots: realtorRoutes.some(({ path, status }) => path === "/realtors/stouffville" && status === "published") ? "index, follow" : "noindex, nofollow",
+      serviceType: "Buyer and seller representation in Whitchurch-Stouffville",
+      town: "Stouffville",
+    }),
+  },
+  {
     route: "/realtors/scugog",
     meta: routeMeta({
       route: "/realtors/scugog",
