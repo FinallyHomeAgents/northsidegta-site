@@ -241,6 +241,7 @@ ${townAgentHtml("uxbridge", "Uxbridge")}
         <p style="font-size:14px;color:var(--ink2);line-height:1.8;">Uxbridge is a practical choice for buyers who are trading commute convenience for lifestyle quality. Canada's Trail Capital designation is not marketing — the trail system is genuinely exceptional. The town has a stable, owner-occupied market character and a local arts and food scene that punches well above its population size.</p>
         <div style="margin-top:14px;display:flex;gap:6px;flex-wrap:wrap;">
           <a href="#contact" class="btn-primary" style="font-size:13px;padding:10px 20px;">Get local guidance</a>
+          <a href="/realtors/uxbridge" class="btn-secondary" style="font-size:13px;padding:9px 18px;">Meet your Uxbridge real estate agents</a>
           <a href="https://northsidegta.ca/neighbourhood-guide" class="btn-secondary" style="font-size:13px;padding:9px 18px;">Compare all towns</a>
         </div>
       </div>

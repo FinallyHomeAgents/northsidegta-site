@@ -472,7 +472,7 @@ export const HOMEPAGE_MARKUP = String.raw`
               <dt>Result</dt><dd>Secured a detached home in Markham — right neighbourhood, right timeline.</dd>
             </dl>
           </article>
-          <article class="move-card move-card--purchased">
+          <article id="uxbridge-client-move" class="move-card move-card--purchased">
             <span class="move-card__ghost" aria-hidden="true">U</span>
             <div class="move-card__top">
               <span class="move-card__type">Purchased</span>

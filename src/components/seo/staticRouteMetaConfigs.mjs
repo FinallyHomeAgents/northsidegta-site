@@ -538,7 +538,7 @@ function makePageSchema({ path, title, description, pageType = "WebPage", image,
       award: volumeAwards.schemaAwards,
     });
   }
-  if (path === "/realtors/east-gwillimbury") {
+  if (path === "/realtors/east-gwillimbury" || path === "/realtors/uxbridge") {
     graph.push({
       "@type": "Person",
       "@id": `${SITE_URL}/#landon-mulhall`,
@@ -682,6 +682,19 @@ const SEO_REMEDIATION_ROUTE_META_CONFIGS = [
       robots: realtorRoutes.some(({ path, status }) => path === "/realtors/east-gwillimbury" && status === "published") ? "index, follow" : "noindex, nofollow",
       serviceType: "Buyer and seller representation in East Gwillimbury",
       town: "East Gwillimbury",
+    }),
+  },
+  {
+    route: "/realtors/uxbridge",
+    meta: routeMeta({
+      route: "/realtors/uxbridge",
+      title: "Uxbridge Real Estate Agents | Finally Home Agents",
+      description: "Buying or selling in Uxbridge? Work with Matthew Mulhall and Landon Mulhall for in-town homes, rural properties and acreage. Book a consultation or request a home value opinion.",
+      image: `${SITE_URL}/uploads/insights/uxbridge-aerial-neighbourhood-2026.jpg`,
+      imageAlt: "Aerial view of an Uxbridge neighbourhood bordered by woodland and fields",
+      robots: realtorRoutes.some(({ path, status }) => path === "/realtors/uxbridge" && status === "published") ? "index, follow" : "noindex, nofollow",
+      serviceType: "Buyer and seller representation in Uxbridge",
+      town: "Uxbridge",
     }),
   },
   { route: "/homeanalysis", meta: routeMeta({ route: "/homeanalysis", title: "Get a Home Value Opinion | NorthSide GTA | Finally Home Agents", description: "Find out what your home in Aurora, Newmarket, Stouffville, Uxbridge, Georgina, East Gwillimbury, or Scugog could sell for today.", image: SELLERS_IMAGE, serviceType: "Home value opinion" }) },
