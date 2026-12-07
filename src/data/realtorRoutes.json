@@ -28,5 +28,10 @@
     "path": "/realtors/stouffville",
     "status": "published",
     "town": "Stouffville"
+  },
+  {
+    "path": "/realtors/aurora",
+    "status": "published",
+    "town": "Aurora"
   }
 ]

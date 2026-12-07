@@ -240,6 +240,7 @@ ${townAgentHtml("aurora", "Aurora")}
         <p style="font-size:14px;color:var(--ink2);line-height:1.8;">Aurora is one of the NorthSide GTA's most established communities — a town where heritage architecture, walkable streets, and strong schools coexist with practical GO Train access to the city. Buyers choosing Aurora are typically prioritising school catchments, mature neighbourhoods, and a lifestyle that doesn't require giving up much of what the city offers.</p>
         <div style="margin-top:14px;display:flex;gap:6px;flex-wrap:wrap;">
           <a href="#contact" class="btn-primary" style="font-size:13px;padding:10px 20px;">Get local guidance</a>
+          <a href="/realtors/aurora" class="btn-secondary" style="font-size:13px;padding:9px 18px;">Meet your Aurora real estate agents</a>
           <a href="https://northsidegta.ca/neighbourhood-guide" class="btn-secondary" style="font-size:13px;padding:9px 18px;">Compare all towns</a>
         </div>
       </div>
