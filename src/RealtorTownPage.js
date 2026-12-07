@@ -162,7 +162,13 @@ export default function RealtorTownPage({ content = georgina }) {
           <article>
             <p className="gr-label">{story.label}</p>
             <h2>{story.heading}</h2>
-            {story.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+            {story.paragraphs?.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+            {story.examples?.map(({ title, detail }) => (
+              <div key={title}>
+                <h3>{title}</h3>
+                <p>{detail}</p>
+              </div>
+            ))}
             <Link className="gr-text-link" to={story.href}>{story.link}</Link>
           </article>
           <article>

@@ -150,6 +150,7 @@ function ContactPageV2() {
                   initialIntent={realtorIntent || "buy"}
                   sourceLabel={realtorIntent ? `${realtorSource.town} Realtor landing page` : undefined}
                   sourceRoute={realtorIntent ? realtorSource.path : undefined}
+                  realtorTown={realtorIntent ? realtorSource.town : undefined}
                   formRef={formRef}
                   whatsappChannel={whatsappChannel}
                 />

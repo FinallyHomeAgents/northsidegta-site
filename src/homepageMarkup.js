@@ -496,7 +496,7 @@ export const HOMEPAGE_MARKUP = String.raw`
               <dt>Result</dt><dd>Sold a detached home in Brooklin and coordinated a smooth transition to the next chapter.</dd>
             </dl>
           </article>
-          <article class="move-card move-card--purchased">
+          <article id="newmarket-client-moves" class="move-card move-card--purchased">
             <span class="move-card__ghost" aria-hidden="true">N</span>
             <div class="move-card__top">
               <span class="move-card__type">Purchased</span>

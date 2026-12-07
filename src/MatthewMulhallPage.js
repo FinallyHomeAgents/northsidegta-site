@@ -234,6 +234,7 @@ export default function MatthewMulhallPage() {
               <p>
                 I have lived in Windsor, Richmond Hill, Newmarket, East Gwillimbury, Uxbridge, and now Keswick. After living in different parts of the GTA and outside it, I moved back north and realized how good life here can be.
               </p>
+              <Link to="/realtors/newmarket" className="inline-block font-semibold text-emerald-900 underline underline-offset-4">Buying or selling in Newmarket</Link>
               <p>
                 The NorthSide GTA is not one generic market. Every town offers something different. Some people want GO access and established neighbourhoods. Others want a larger yard, a quieter street, trails, golf, lake access, or a community where people know each other. My role is to help you understand those differences before a listing makes the decision for you.
               </p>

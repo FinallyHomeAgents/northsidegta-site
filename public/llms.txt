@@ -41,6 +41,7 @@ Finally Home Agents operates NorthSide GTA, a real estate and community-informat
 - [Georgina](https://northsidegta.ca/realtors/georgina): Buyer and seller consultations, with guidance for Keswick, Simcoe Landing, Sutton, Jackson’s Point and Pefferlaw.
 - [East Gwillimbury](https://northsidegta.ca/realtors/east-gwillimbury): Buyer and seller consultations, with guidance for Holland Landing, Sharon, Queensville, River Drive Park and Mount Albert.
 - [Uxbridge](https://northsidegta.ca/realtors/uxbridge): Buyer and seller consultations for in-town homes, hamlets and rural acreage.
+- [Newmarket](https://northsidegta.ca/realtors/newmarket): Buyer and seller consultations for Main Street, Stonehaven, Summerhill, Woodland Hill and nearby neighbourhoods.
 
 ## Organization
 

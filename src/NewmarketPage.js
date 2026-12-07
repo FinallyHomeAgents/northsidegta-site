@@ -240,6 +240,7 @@ ${townAgentHtml("newmarket", "Newmarket")}
         <p style="font-size:14px;color:var(--ink2);line-height:1.8;">Newmarket is one of the NorthSide GTA's more active real estate markets and a practical town for buyers who want city-level convenience without the city price. A walkable Main Street, reliable GO service, and established neighbourhoods like Stonehaven-Wyndham make it a consistent first choice for families relocating from North Toronto, Thornhill, or Markham.</p>
         <div style="margin-top:14px;display:flex;gap:6px;flex-wrap:wrap;">
           <a href="#contact" class="btn-primary" style="font-size:13px;padding:10px 20px;">Get local guidance</a>
+          <a href="/realtors/newmarket" class="btn-secondary" style="font-size:13px;padding:9px 18px;">Meet your Newmarket real estate agents</a>
           <a href="https://northsidegta.ca/neighbourhood-guide" class="btn-secondary" style="font-size:13px;padding:9px 18px;">Compare all towns</a>
         </div>
       </div>
