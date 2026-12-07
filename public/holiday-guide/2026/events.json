@@ -554,5 +554,130 @@
     "img": "scene-0.svg",
     "sourceType": "Independent organizer",
     "endDate": "2027-01-01"
+  },
+  {
+    "id": "uxbridge-final-market",
+    "town": "Uxbridge",
+    "name": "Holiday Farmers’ Market · final 2026 date",
+    "dates": [
+      "2026-12-13"
+    ],
+    "time": "10 am–3 pm",
+    "place": "Uxbridge Arena · 291 Brock St W",
+    "price": "Check organizer for admission details",
+    "priceType": "unknown",
+    "kind": "Markets",
+    "desc": "Pick up local gifts, baking and farm-fresh treats at the last holiday farmers’ market of the year.",
+    "note": "Indoors with approximately 30–35 vendors. This is the arena location, not the summer market site.",
+    "url": "https://uxbridgefarmersmarket.ca/events",
+    "img": "scene-4.svg",
+    "checked": "2026-12-07",
+    "added": "2026-12-07",
+    "sourceType": "Independent organizer"
+  },
+  {
+    "id": "santa-drawing",
+    "town": "Stouffville",
+    "name": "Santa’s Cartoon Drawing Workshop",
+    "dates": [
+      "2026-12-13"
+    ],
+    "time": "10–11:15 am or noon–1:15 pm",
+    "place": "Code Ninjas Stouffville · 6601 Main St, Units 7 & 8",
+    "price": "Free · registration required",
+    "priceType": "free",
+    "kind": "Seasonal",
+    "desc": "Little artists aged 6–10 can learn to draw Santa and take home their own festive creation. Materials are provided.",
+    "note": "Parents must stay. Morning session was full when checked; afternoon showed limited availability. Check registration for current spaces; one session per child.",
+    "url": "https://www.d-coding.ca/events/santa-s-cartoon-drawing-workshop",
+    "img": "scene-2.svg",
+    "checked": "2026-12-07",
+    "added": "2026-12-07",
+    "sourceType": "Independent organizer"
+  },
+  {
+    "id": "vintage-weekend",
+    "town": "Scugog / Port Perry",
+    "name": "Vintage Holiday Weekend",
+    "dates": [
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13"
+    ],
+    "time": "Saturday carollers 12:30–3 pm · business hours vary",
+    "place": "Historic downtown Port Perry · Queen Street",
+    "price": "Free admission · purchases extra",
+    "priceType": "free",
+    "kind": "Seasonal",
+    "desc": "Bundle up for festive shop windows, seasonal treats and a nostalgic small-town outing. Costumed carollers bring extra Christmas spirit on Saturday.",
+    "note": "BIA event listing gives December 11–13; its homepage banner also mentions December 10. This card uses the dated event listing. Santa visits have a separate schedule; confirm before travelling.",
+    "url": "https://portperrybia.ca/",
+    "img": "scene-0.svg",
+    "checked": "2026-12-07",
+    "added": "2026-12-07",
+    "sourceType": "Independent organizer"
+  },
+  {
+    "id": "barrel-boys-christmas",
+    "town": "Georgina",
+    "name": "Bluegrass Christmas with The Barrel Boys",
+    "dates": [
+      "2026-12-10"
+    ],
+    "time": "7:30 pm",
+    "place": "Stephen Leacock Theatre · Keswick",
+    "price": "$49 + HST",
+    "priceType": "paid",
+    "kind": "Music",
+    "desc": "Make an evening of live Christmas music with The Barrel Boys at Georgina’s local theatre.",
+    "note": "Ticketed concert. Check remaining tickets, seating and any additional booking charges with the theatre.",
+    "url": "https://secure1.tixhub.com/georgina/online/index.asp",
+    "img": "scene-5.svg",
+    "checked": "2026-12-07",
+    "added": "2026-12-07",
+    "sourceType": "Independent organizer"
+  },
+  {
+    "id": "dolly-christmas",
+    "town": "Georgina",
+    "name": "Dolly’s Country Christmas · tribute concert",
+    "dates": [
+      "2026-12-17"
+    ],
+    "time": "7:30 pm",
+    "place": "Stephen Leacock Theatre · Keswick",
+    "price": "$59 + HST",
+    "priceType": "paid",
+    "kind": "Music",
+    "desc": "A country-flavoured Christmas night out with a Dolly Parton tribute at the Stephen Leacock Theatre.",
+    "note": "Tribute performance, not an appearance by Dolly Parton. Check remaining tickets and any additional booking charges.",
+    "url": "https://secure1.tixhub.com/georgina/online/index.asp",
+    "img": "scene-5.svg",
+    "checked": "2026-12-07",
+    "added": "2026-12-07",
+    "sourceType": "Independent organizer"
+  },
+  {
+    "id": "niemi-christmas",
+    "town": "East Gwillimbury",
+    "name": "Niemi Christmas Market & GnomeVille",
+    "dates": [
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-18",
+      "2026-12-19"
+    ],
+    "time": "Market noon–8 pm · GnomeVille booked time slots",
+    "place": "Niemi Family Farm · 18463 Highway 48, Mount Albert",
+    "price": "Vendor market free · GnomeVille ticketed separately",
+    "priceType": "free",
+    "kind": "Markets",
+    "desc": "Browse local vendors and Finnish baking, then warm up by a bonfire. For a bigger adventure, separately booked GnomeVille includes Santa, a train ride, animals and a lit forest path.",
+    "note": "Outdoor farm: dress for the weather. Free admission applies only to the vendor market. GnomeVille needs a separate paid booking; check live prices and availability. December 12 sessions were available when checked. No Sunday December 13 sessions are listed. Market hours are corroborated by current event coverage.",
+    "url": "https://fareharbor.com/embeds/book/niemifamilyfarm/items/329814/?flow=478691&full-items=yes",
+    "img": "scene-4.svg",
+    "checked": "2026-12-07",
+    "added": "2026-12-07",
+    "sourceType": "Independent organizer"
   }
 ]
