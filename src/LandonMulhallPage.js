@@ -385,13 +385,14 @@ export default function LandonMulhallPage() {
               />
               <span className="absolute bottom-4 left-4 rounded-full bg-white px-4 py-2 text-sm font-semibold text-[#153722] shadow-lg">Lifestyle first. Then the house.</span>
             </div>
-            <div>
+            <div id="east-gwillimbury-buyer-story" className="scroll-mt-32">
               <Eyebrow>A client story</Eyebrow>
               <h2 className="mt-4 text-3xl font-semibold tracking-[-0.025em] text-[#153722] sm:text-4xl">They were comparing Scugog and East Gwillimbury. Their lifestyle pointed to one.</h2>
               <div className="mt-6 space-y-5 text-lg leading-8 text-slate-700">
                 <p>First-time buyers came to me deciding between Scugog and East Gwillimbury. Instead of starting with listings, I learned how they spent their time, what they needed nearby, and what they wanted daily life to feel like.</p>
                 <p>Based on that conversation, I recommended focusing on East Gwillimbury. Within a few weeks, they found the right home and purchased it below the asking price.</p>
                 <p className="font-semibold text-[#2c5520]">The point was not to sell them on a town. It was to understand them well enough to make a useful recommendation.</p>
+                <Link to="/realtors/east-gwillimbury" className="inline-block font-semibold text-emerald-900 underline underline-offset-4">Buying or selling in East Gwillimbury</Link>
               </div>
             </div>
           </div>

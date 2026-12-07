@@ -529,13 +529,21 @@ function makePageSchema({ path, title, description, pageType = "WebPage", image,
       description,
     });
   }
-  if (path === "/realtors/georgina") {
+  if (realtorRoutes.some((route) => route.path === path)) {
     graph.push({
       "@type": "Person",
       "@id": `${SITE_URL}/#matthew-mulhall`,
       name: volumeAwards.recipient,
       url: `${SITE_URL}/agents/matthew-mulhall`,
       award: volumeAwards.schemaAwards,
+    });
+  }
+  if (path === "/realtors/east-gwillimbury") {
+    graph.push({
+      "@type": "Person",
+      "@id": `${SITE_URL}/#landon-mulhall`,
+      name: "Landon Mulhall",
+      url: `${SITE_URL}/agents/landon-mulhall`,
     });
   }
   if (town) {
@@ -661,6 +669,19 @@ const SEO_REMEDIATION_ROUTE_META_CONFIGS = [
       robots: realtorRoutes.some(({ path, status }) => path === "/realtors/georgina" && status === "published") ? "index, follow" : "noindex, nofollow",
       serviceType: "Buyer and seller representation in Georgina",
       town: "Georgina",
+    }),
+  },
+  {
+    route: "/realtors/east-gwillimbury",
+    meta: routeMeta({
+      route: "/realtors/east-gwillimbury",
+      title: "East Gwillimbury Real Estate Agents | Finally Home Agents",
+      description: "Buy or sell in East Gwillimbury with Matthew Mulhall and local resident Landon Mulhall. Get advice for Sharon, Queensville, Holland Landing and Mount Albert.",
+      image: `${SITE_URL}/uploads/insights/east-gwillimbury-queensville-aerial-2026.jpg`,
+      imageAlt: "Aerial view of homes and green space in Queensville, East Gwillimbury",
+      robots: realtorRoutes.some(({ path, status }) => path === "/realtors/east-gwillimbury" && status === "published") ? "index, follow" : "noindex, nofollow",
+      serviceType: "Buyer and seller representation in East Gwillimbury",
+      town: "East Gwillimbury",
     }),
   },
   { route: "/homeanalysis", meta: routeMeta({ route: "/homeanalysis", title: "Get a Home Value Opinion | NorthSide GTA | Finally Home Agents", description: "Find out what your home in Aurora, Newmarket, Stouffville, Uxbridge, Georgina, East Gwillimbury, or Scugog could sell for today.", image: SELLERS_IMAGE, serviceType: "Home value opinion" }) },

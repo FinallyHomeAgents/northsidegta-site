@@ -1,6 +1,12 @@
 [
   {
     "path": "/realtors/georgina",
-    "status": "published"
+    "status": "published",
+    "town": "Georgina"
+  },
+  {
+    "path": "/realtors/east-gwillimbury",
+    "status": "published",
+    "town": "East Gwillimbury"
   }
 ]

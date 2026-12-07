@@ -240,6 +240,7 @@ ${townAgentHtml("east-gwillimbury", "East Gwillimbury")}
         <p style="font-size:14px;color:var(--ink2);line-height:1.8;">East Gwillimbury is a practical choice for buyers who are prioritising home size, lot size, and newer construction over commute convenience. Communities like Sharon, Queensville, and Holland Landing are growing quickly, with meaningful infrastructure investment underway. The trade-off is clear: daily driving is required, and the local amenity base is still developing.</p>
         <div style="margin-top:14px;display:flex;gap:6px;flex-wrap:wrap;">
           <a href="#contact" class="btn-primary" style="font-size:13px;padding:10px 20px;">Get local guidance</a>
+          <a href="/realtors/east-gwillimbury" class="btn-secondary" style="font-size:13px;padding:9px 18px;">Meet your East Gwillimbury real estate agents</a>
           <a href="https://northsidegta.ca/neighbourhood-guide" class="btn-secondary" style="font-size:13px;padding:9px 18px;">Compare all towns</a>
         </div>
       </div>
