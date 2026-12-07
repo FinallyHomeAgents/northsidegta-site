@@ -48,6 +48,7 @@ const routeModules = {
   "/communities": "../src/CommunitiesPage",
   "/listings/5670-thomas-drive-baldwin": "../src/listings/ThomasDriveListingPage",
   "/realtors/georgina": "../src/GeorginaRealtorPage",
+  "/realtors/east-gwillimbury": "../src/EastGwillimburyRealtorPage",
   "/communities/georgina": "../src/GeorginaPage",
   "/communities/east-gwillimbury": "../src/EastGwillimburyPage",
   "/communities/newmarket": "../src/NewmarketPage",

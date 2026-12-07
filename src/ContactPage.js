@@ -2,6 +2,7 @@ import { submitWebsiteInquiry } from "./lib/submitWebsiteInquiry";
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { useLocation } from "react-router-dom";
 import HeaderShell from "./components/HeaderShell";
+import realtorRoutes from "./data/realtorRoutes.json";
 import SmartContactForm from "./components/contact/SmartContactForm";
 import Button from "./components/ui/Button";
 // ⬇️ remove the Legacy import and the feature flag
@@ -30,14 +31,19 @@ function ContactPageV2() {
   const { search, hash } = useLocation();
   const params = new URLSearchParams(search);
   const requestedIntent = params.get("intent");
-  const georginaIntent = params.get("from") === "georgina-realtor" &&
-    (requestedIntent === "buy" || requestedIntent === "sell") ? requestedIntent : null;
+  const from = params.get("from");
+  const realtorSource = from?.endsWith("-realtor")
+    ? realtorRoutes.find(({ path }) => path === `/realtors/${from.slice(0, -"-realtor".length)}`)
+    : null;
+  const realtorIntent = realtorSource && (requestedIntent === "buy" || requestedIntent === "sell")
+    ? requestedIntent
+    : null;
 
   useEffect(() => {
-    if (georginaIntent && hash === "#contact-form") {
+    if (realtorIntent && hash === "#contact-form") {
       formSectionRef.current?.scrollIntoView({ block: "start" });
     }
-  }, [georginaIntent, hash]);
+  }, [realtorIntent, hash, realtorSource]);
 
   const whatsappChannel = useMemo(
     () => channels.find((item) => item.key === "whatsapp"),
@@ -139,11 +145,11 @@ function ContactPageV2() {
                   className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-emerald-400 via-emerald-500 to-emerald-600"
                 />
                 <SmartContactForm
-                  key={georginaIntent || "default"}
+                  key={realtorIntent ? `${realtorSource.path}:${realtorIntent}` : "default"}
                   config={config}
-                  initialIntent={georginaIntent || "buy"}
-                  sourceLabel={georginaIntent ? "Georgina Realtor landing page" : undefined}
-                  sourceRoute={georginaIntent ? "/realtors/georgina" : undefined}
+                  initialIntent={realtorIntent || "buy"}
+                  sourceLabel={realtorIntent ? `${realtorSource.town} Realtor landing page` : undefined}
+                  sourceRoute={realtorIntent ? realtorSource.path : undefined}
                   formRef={formRef}
                   whatsappChannel={whatsappChannel}
                 />
