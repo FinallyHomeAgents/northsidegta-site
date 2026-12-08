@@ -2,12 +2,12 @@
   "_readme": "Monthly figures come from the TRREB Market Watch PDF. Community figures come from the quarterly TRREB Community Housing Market Report. Never publish a value you have not eyeballed against the source PDF. Run `npm run data:validate` before committing.",
   "schemaVersion": 2,
   "monthly": {
-    "period": "2026-10",
-    "periodLabel": "October 2026",
-    "source": "TRREB Market Watch, October 2026, page 3 (All Home Types)",
-    "sourceUrl": "https://trreb.ca/wp-content/files/market-stats/market-watch/mw2610.pdf",
-    "verifiedBy": "Codex — source PDF visual cross-check",
-    "verifiedOn": "2026-11-13"
+    "period": "2026-11",
+    "periodLabel": "November 2026",
+    "source": "TRREB Market Watch, November 2026, page 3 (All Home Types)",
+    "sourceUrl": "https://trreb.ca/wp-content/files/market-stats/market-watch/mw2611.pdf",
+    "verifiedBy": "Codex — TRREB source table cross-check",
+    "verifiedOn": "2026-12-08"
   },
   "community": {
     "period": null,
@@ -774,11 +774,11 @@
       "region": "York",
       "byType": {
         "all": {
-          "avg": 812044,
-          "median": 740000,
-          "sales": 71,
-          "newListings": 160,
-          "ldom": 37,
+          "avg": 807804,
+          "median": 680000,
+          "sales": 45,
+          "newListings": 141,
+          "ldom": 34,
           "yoy": null
         },
         "detached": {
@@ -989,11 +989,11 @@
       "region": "York",
       "byType": {
         "all": {
-          "avg": 1193871,
-          "median": 993000,
-          "sales": 31,
-          "newListings": 98,
-          "ldom": 41,
+          "avg": 1022132,
+          "median": 925000,
+          "sales": 19,
+          "newListings": 81,
+          "ldom": 26,
           "yoy": null
         },
         "detached": {
@@ -1204,11 +1204,11 @@
       "region": "York",
       "byType": {
         "all": {
-          "avg": 959094,
-          "median": 875000,
-          "sales": 98,
-          "newListings": 193,
-          "ldom": 28,
+          "avg": 899034,
+          "median": 850000,
+          "sales": 70,
+          "newListings": 142,
+          "ldom": 33,
           "yoy": null
         },
         "detached": {
@@ -1419,11 +1419,11 @@
       "region": "York",
       "byType": {
         "all": {
-          "avg": 1170302,
-          "median": 1131500,
-          "sales": 50,
-          "newListings": 164,
-          "ldom": 39,
+          "avg": 1225272,
+          "median": 1065000,
+          "sales": 48,
+          "newListings": 94,
+          "ldom": 33,
           "yoy": null
         },
         "detached": {
@@ -1634,11 +1634,11 @@
       "region": "York",
       "byType": {
         "all": {
-          "avg": 1157780,
-          "median": 1036940,
-          "sales": 52,
-          "newListings": 151,
-          "ldom": 28,
+          "avg": 1455254,
+          "median": 1026000,
+          "sales": 40,
+          "newListings": 102,
+          "ldom": 45,
           "yoy": null
         },
         "detached": {
@@ -1849,11 +1849,11 @@
       "region": "Durham",
       "byType": {
         "all": {
-          "avg": 992727,
-          "median": 1035000,
-          "sales": 11,
-          "newListings": 59,
-          "ldom": 38,
+          "avg": 1132521,
+          "median": 1050000,
+          "sales": 19,
+          "newListings": 35,
+          "ldom": 40,
           "yoy": null
         },
         "detached": {
@@ -2064,11 +2064,11 @@
       "region": "Durham",
       "byType": {
         "all": {
-          "avg": 976907,
-          "median": 880000,
+          "avg": 793073,
+          "median": 785000,
           "sales": 27,
-          "newListings": 74,
-          "ldom": 50,
+          "newListings": 45,
+          "ldom": 41,
           "yoy": null
         },
         "detached": {
