@@ -1,3 +1,6 @@
+import {captureArrival} from "./lib/inquiry-attribution/runtime.mjs";
+import {useLocation} from "react-router-dom";
+function InquiryAttributionRoute(){const location=useLocation();React.useLayoutEffect(()=>captureArrival(),[location.pathname,location.search]);return null;}
 // src/App.js
 import React, { useEffect } from "react";
 import { Analytics } from "@vercel/analytics/react";
@@ -111,7 +114,7 @@ function App() {
 
   return (
     <div data-test="app-shell">
-      <Router>
+      <Router><InquiryAttributionRoute />
         <HeaderShellProvider>
         <GlobalStructuredData />
         <GlobalDefaultMeta />

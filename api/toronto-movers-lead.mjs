@@ -24,7 +24,7 @@ export function createMoveHandler({env=process.env,guard,deliver,measure=record,
   const a=attribution(b.attribution);
   if(a.test){await reservation.release().catch(()=>{});return res.status(200).json({ok:true,preview:true});}
   const fields={name,email,phone,needs,tracking_source:a.source,tracking_content:a.content,request:'NorthSide Move Analysis',response_time:'Within two business days',consent:true,consent_text:'I’d like Matthew or Landon to contact me about my move.',submitted_at:now(),marketing_consent:false,_subject:'Toronto Movers — Move Analysis',_replyto:email};
-  const mapped={method:req.method,headers:req.headers,socket:req.socket,body:{destination,source:'contact',pageUrl:'https://northsidegta.ca/toronto-movers',submissionId:b.submissionId,fields}};
+  const mapped={method:req.method,headers:req.headers,socket:req.socket,body:{inquiryAttribution:b.inquiryAttribution,destination,source:'contact',pageUrl:'https://northsidegta.ca/toronto-movers',submissionId:b.submissionId,fields}};
   // Keep delivery routing and HQ behavior governed by the existing website settings.
   try{
    // Import the shared ESM handler directly: the full site compiles API .js files to CommonJS.

@@ -1,3 +1,4 @@
+import {inquiryAttribution} from '../lib/inquiry-attribution/runtime.mjs';
 import React, { useRef, useState } from 'react';
 import { trackBuyingPower } from '../lib/buyingPowerTracking';
 
@@ -22,7 +23,7 @@ export default function BuyingPowerLeadForm({ type, value, address = '', onAddre
     try {
       const response = await fetch('/api/buying-power-lead', {
         method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ leadType: type, estimatedValue: value,
+        body: JSON.stringify({ inquiryAttribution:inquiryAttribution(), leadType: type, estimatedValue: value,
           email: form.get('email'), name: form.get('name') || '', phone: form.get('phone') || '',
           address: valuation ? address : '', contactPreference: preference,
           contactConsent: form.get('contactConsent') === 'on',

@@ -1,3 +1,4 @@
+import {inquiryAttribution} from './lib/inquiry-attribution/runtime.mjs';
 import React,{useEffect,useMemo,useRef,useState}from"react";
 import{createPortal}from"react-dom";
 import{trackEvent}from"./utils/analytics";
@@ -196,7 +197,7 @@ export default function PlayYourBudgetPage(){
    submittedAt:new Date().toISOString()
   };
   try{
-   const response=await fetch("/api/play-your-budget-lead",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(payload)});
+   const response=await fetch("/api/play-your-budget-lead",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({...payload,inquiryAttribution:inquiryAttribution()})});
    const body=await response.json().catch(()=>({}));
    if(!response.ok)throw new Error(body.error||"Unable to send your request.");
    setLastSubmittedSignature(leadSignature());

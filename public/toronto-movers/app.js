@@ -1,3 +1,4 @@
+(async()=>{const {captureArrival,inquiryAttribution}=await import('/inquiry-attribution/runtime.mjs').catch(()=>({captureArrival(){},inquiryAttribution(){return null;}}));captureArrival();
 const form=document.querySelector('#move-form'),complete=document.querySelector('#complete');
 const card=document.querySelector('.card');const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');let lightFrame=0;card.addEventListener('pointermove',e=>{if(reducedMotion.matches||e.pointerType!=='mouse')return;cancelAnimationFrame(lightFrame);lightFrame=requestAnimationFrame(()=>{const r=card.getBoundingClientRect();card.style.setProperty('--light-x',`${e.clientX-r.left}px`);card.style.setProperty('--light-y',`${e.clientY-r.top}px`);});});form.querySelectorAll('input:not([type="checkbox"]),textarea').forEach(field=>field.addEventListener('input',()=>field.classList.toggle('field-ready',Boolean(field.value.trim())&&field.checkValidity())));
 const finePointer=window.matchMedia('(hover: hover) and (pointer: fine)');let sceneFrame=0;document.addEventListener('pointermove',e=>{if(reducedMotion.matches||!finePointer.matches||e.pointerType!=='mouse')return;cancelAnimationFrame(sceneFrame);sceneFrame=requestAnimationFrame(()=>{document.documentElement.style.setProperty('--scene-x',`${(e.clientX/window.innerWidth-.5)*-12}px`);document.documentElement.style.setProperty('--scene-y',`${(e.clientY/window.innerHeight-.5)*-8}px`);});});document.documentElement.addEventListener('pointerleave',()=>{cancelAnimationFrame(sceneFrame);document.documentElement.style.setProperty('--scene-x','0px');document.documentElement.style.setProperty('--scene-y','0px');});reducedMotion.addEventListener('change',()=>{document.documentElement.style.setProperty('--scene-x','0px');document.documentElement.style.setProperty('--scene-y','0px');});
@@ -18,7 +19,7 @@ function placeReviews(){if(mobileReviews.matches){card.after(reviewCard);}else{d
 mobileReviews.addEventListener('change',placeReviews);placeReviews();
 
 form.elements.phone.addEventListener('input',()=>form.elements.phone.setCustomValidity(''));
-let submissionId=crypto.randomUUID(),lastFields='',sending=false;
+let submissionId=crypto.randomUUID(),lastFields='',sending=false,savedInquiry=null;
 const errorBox=document.querySelector('#form-error'),submitButton=form.querySelector('[type="submit"]');
 form.elements.phone.addEventListener('input',()=>form.elements.phone.setCustomValidity(''));
 form.addEventListener('submit',async event=>{
@@ -28,13 +29,13 @@ form.addEventListener('submit',async event=>{
  form.elements.name.setCustomValidity(form.elements.name.value.trim()?'':'Please enter your name.');
  if(!form.reportValidity())return;
  const fields={name:form.elements.name.value.trim(),email:form.elements.email.value.trim(),phone:form.elements.phone.value.trim(),needs:form.elements.needs.value.trim(),consent:form.elements.consent.checked,'bot-field':form.elements['bot-field'].value};
- const key=JSON.stringify(fields);if(lastFields&&lastFields!==key)submissionId=crypto.randomUUID();lastFields=key;
+ const key=JSON.stringify(fields);if(lastFields&&lastFields!==key)submissionId=crypto.randomUUID();if(lastFields!==key)savedInquiry=inquiryAttribution();lastFields=key;
  sending=true;submitButton.disabled=true;form.setAttribute('aria-busy','true');errorBox.hidden=true;
  try{
   const challenge=await fetch('/api/homepage-challenge',{headers:{Accept:'application/json'},cache:'no-store',signal:AbortSignal.timeout(12000)});
   const token=await challenge.json();if(!challenge.ok||!token.token)throw Error(token.error||'The form check is unavailable. Please try again.');
   await new Promise(resolve=>setTimeout(resolve,Math.min(5000,Math.max(1100,Number(token.readyAfterMs)||1100))));
-  const response=await fetch('/api/toronto-movers-lead',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({...fields,submissionId,formToken:token.token}),signal:AbortSignal.timeout(20000)});
+  const response=await fetch('/api/toronto-movers-lead',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({...fields,inquiryAttribution:savedInquiry,submissionId,formToken:token.token}),signal:AbortSignal.timeout(20000)});
   const result=await response.json();if(!response.ok||!result.ok)throw Error(result.error||'Unable to confirm delivery. Please contact contact@finallyhomeagents.com before retrying.');
   complete.querySelector('.confirmation').textContent=result.preview?'Preview check complete.':'Your request is received.';
   document.querySelector('#receipt-message').textContent=result.preview?'No lead was sent or saved. When launched, Matthew or Landon will email your personal Move Analysis within two business days.':'Matthew or Landon will email your personal Move Analysis within two business days, covering community recommendations, relevant home examples and key trade-offs. If we need more detail, we’ll contact you.';
@@ -46,3 +47,5 @@ form.elements.name.addEventListener('input',()=>form.elements.name.setCustomVali
 document.querySelector('#edit').addEventListener('click',()=>{complete.hidden=true;form.hidden=false;form.elements.name.focus();});
 
 if(['localhost','127.0.0.1'].includes(location.hostname)){document.querySelector('.note').textContent='Private test preview · Nothing is sent or saved.';}
+
+})();

@@ -1,3 +1,4 @@
+import {inquiryAttribution} from './inquiry-attribution/runtime.mjs';
 // Keep a stable reference across retries without storing contact details on disk.
 const attempts = new Map();
 export async function submitWebsiteInquiry(endpoint, options, source = 'contact') {
@@ -23,7 +24,7 @@ export async function submitWebsiteInquiry(endpoint, options, source = 'contact'
   const key = Array.from(new Uint8Array(digest), b => b.toString(16).padStart(2, '0')).join('');
   if (!attempts.has(key)) {
     if (attempts.size >= 50) attempts.delete(attempts.keys().next().value);
-    attempts.set(key, { submissionId: window.crypto.randomUUID(), fields });
+    attempts.set(key, { submissionId: window.crypto.randomUUID(), fields, inquiryAttribution: inquiryAttribution() });
   }
   const attempt = attempts.get(key);
   return fetch('/api/website-inquiry', {

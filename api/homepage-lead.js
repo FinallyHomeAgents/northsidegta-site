@@ -159,7 +159,7 @@ return async function handler(req, res) {
   if (process.env.NORTHSIDE_HQ_CAPTURE_ENABLED === 'true') {
     try {
       const {queueHomepageInquiry} = await import('../lib/headquarters-capture.mjs')
-      await (queueInquiry || queueHomepageInquiry)({...payload, submissionId: normalizeText(body.submissionId, 80)})
+      await (queueInquiry || queueHomepageInquiry)({...payload, inquiryAttribution:body.inquiryAttribution, submissionId: normalizeText(body.submissionId, 80)})
     } catch {
       await reservation.release().catch(() => {})
       sendResponse(req, res, 503, { ok: false, error: 'Unable to save your inquiry right now. Please try again.' })

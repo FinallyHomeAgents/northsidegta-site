@@ -1,3 +1,4 @@
+import {inquiryAttribution} from './lib/inquiry-attribution/runtime.mjs';
 import {trackedInquiryPage} from "./lib/campaign-journey.mjs";
 import React, { useMemo, useState } from "react";
 import { Navigate } from "react-router-dom";
@@ -175,7 +176,7 @@ export default function CoffeePage() {
       const response = await fetch("/api/coffee-request", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload),
+        body: JSON.stringify({...payload,inquiryAttribution:inquiryAttribution()}),
       });
 
       if (!response.ok) {

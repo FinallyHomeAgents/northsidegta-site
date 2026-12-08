@@ -1,3 +1,4 @@
+import {inquiryAttribution} from './lib/inquiry-attribution/runtime.mjs';
 import React, { Suspense, lazy, useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import DynamicMetaTags from "./components/seo/DynamicMetaTags";
@@ -242,7 +243,7 @@ export default function HomePage() {
         const response = await fetch(form.action, {
           method: "POST",
           headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify(Object.fromEntries(formData.entries())),
+          body: JSON.stringify({...Object.fromEntries(formData.entries()),inquiryAttribution:inquiryAttribution()}),
           credentials: "same-origin",
           signal: requestController.signal,
         });

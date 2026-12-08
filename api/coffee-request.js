@@ -192,7 +192,7 @@ export default async function handler(req, res) {
       const service = await import('../lib/service-request-capture.mjs')
       const { getRedisClient } = await import('../lib/communityRanking/kv-client.js')
       const redis = getRedisClient()
-      const record = { ...payload, id: randomUUID(), receivedAt: new Date().toISOString(), name: payload.fullName }
+      const record = { ...payload, inquiryAttribution:body.inquiryAttribution, id: randomUUID(), receivedAt: new Date().toISOString(), name: payload.fullName }
       const saved = await service.persistServiceRequest('coffee', record, { redis })
       hqCapture = { ...saved, outcome: async status => { try { await service.recordServiceNotification('coffee', saved.reference, status, { redis }) } catch { console.error('HQ notification outcome not saved') } } }
     } catch { return res.status(503).json({ ok: false, error: 'We could not save your request. Please try again.' }) }
