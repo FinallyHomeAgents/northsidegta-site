@@ -1,7 +1,7 @@
 {
-  "period": "October 2026",
-  "lastUpdated": "October 2026",
-  "source": "TRREB Market Watch, October 2026, page 3 (All Home Types)",
+  "period": "November 2026",
+  "lastUpdated": "November 2026",
+  "source": "TRREB Market Watch, November 2026, page 3 (All Home Types)",
   "homeType": "All Home Types",
   "toronto": {
     "condoAverage": null,
@@ -10,53 +10,53 @@
   "municipalities": {
     "aurora": {
       "name": "Aurora",
-      "averageSalePrice": "$1,170,302",
-      "salesCount": 50,
-      "avgLdom": 39,
+      "averageSalePrice": "$1,225,272",
+      "salesCount": 48,
+      "avgLdom": 33,
       "yearOverYear": null
     },
     "newmarket": {
       "name": "Newmarket",
-      "averageSalePrice": "$959,094",
-      "salesCount": 98,
-      "avgLdom": 28,
+      "averageSalePrice": "$899,034",
+      "salesCount": 70,
+      "avgLdom": 33,
       "yearOverYear": null
     },
     "stouffville": {
       "name": "Whitchurch-Stouffville",
-      "averageSalePrice": "$1,157,780",
-      "salesCount": 52,
-      "avgLdom": 28,
+      "averageSalePrice": "$1,455,254",
+      "salesCount": 40,
+      "avgLdom": 45,
       "yearOverYear": null
     },
     "east-gwillimbury": {
       "name": "East Gwillimbury",
-      "averageSalePrice": "$1,193,871",
-      "salesCount": 31,
-      "avgLdom": 41,
+      "averageSalePrice": "$1,022,132",
+      "salesCount": 19,
+      "avgLdom": 26,
       "yearOverYear": null
     },
     "georgina": {
       "name": "Georgina",
-      "averageSalePrice": "$812,044",
-      "salesCount": 71,
-      "avgLdom": 37,
+      "averageSalePrice": "$807,804",
+      "salesCount": 45,
+      "avgLdom": 34,
       "yearOverYear": null
     },
     "uxbridge": {
       "name": "Uxbridge",
-      "averageSalePrice": "$992,727",
-      "salesCount": 11,
-      "avgLdom": 38,
+      "averageSalePrice": "$1,132,521",
+      "salesCount": 19,
+      "avgLdom": 40,
       "yearOverYear": null
     },
     "scugog": {
       "name": "Scugog",
-      "averageSalePrice": "$976,907",
+      "averageSalePrice": "$793,073",
       "salesCount": 27,
-      "avgLdom": 50,
+      "avgLdom": 41,
       "yearOverYear": null
     }
   },
-  "sourceUrl": "https://trreb.ca/wp-content/files/market-stats/market-watch/mw2610.pdf"
+  "sourceUrl": "https://trreb.ca/wp-content/files/market-stats/market-watch/mw2611.pdf"
 }
