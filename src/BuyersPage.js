@@ -57,7 +57,7 @@ const TOWN_DATA = {
     slug: "uxbridge",
     reasons: [
       "Trail Capital of Canada — 10,000+ acres of protected trails",
-      "Most space per dollar in the NorthSide GTA",
+      "In-town homes and rural properties with room to spread out",
       "Heritage downtown with real small-town character",
     ],
   },
@@ -65,7 +65,7 @@ const TOWN_DATA = {
     slug: "georgina",
     reasons: [
       "Lake Simcoe waterfront — Keswick and Sutton",
-      "Most affordable avg. price in the NorthSide GTA",
+      "A range of price points across town and rural properties",
       "Growing fast with new amenities",
     ],
   },

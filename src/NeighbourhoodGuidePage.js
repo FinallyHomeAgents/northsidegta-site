@@ -5,6 +5,9 @@ import { initGuideInquiry } from "./lib/guideInquiry";
 import MARKET_DATA from "./data/marketData.json";
 
 const GUIDE_MARKET = MARKET_DATA.municipalities;
+const priceInDollars = (town) => Number(town.averageSalePrice.replace(/[^\d]/g, ""));
+const GUIDE_LOWEST_AVERAGE = Object.values(GUIDE_MARKET)
+  .reduce((lowest, town) => priceInDollars(town) < priceInDollars(lowest) ? town : lowest);
 const PAGE_STYLE = `
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
 :root{
@@ -355,7 +358,7 @@ const PAGE_SCHEMA = `{
         {"@type":"Question","name":"What is the average home price in Aurora Ontario 2026?","acceptedAnswer":{"@type":"Answer","text":"In ${MARKET_DATA.period}, Aurora's exact average sale price across all home types was ${GUIDE_MARKET.aurora.averageSalePrice}, with ${GUIDE_MARKET.aurora.salesCount} sales and an Avg. LDOM of ${GUIDE_MARKET.aurora.avgLdom}. Source: ${MARKET_DATA.source}."}},
         {"@type":"Question","name":"Which towns north of Toronto have GO Train access?","acceptedAnswer":{"@type":"Answer","text":"Aurora and Newmarket are served by the GO Barrie line with service to Union Station. Stouffville is served by the GO Stouffville line. East Gwillimbury, Georgina, Uxbridge, and Scugog are car-dependent for Toronto commuting."}},
         {"@type":"Question","name":"What is Georgina Ontario known for?","acceptedAnswer":{"@type":"Answer","text":"Georgina is known for Lake Simcoe waterfront living across communities including Keswick, Sutton, and Jackson's Point. It is one of York Region's most affordable municipalities and is popular with remote workers and buyers seeking waterfront access."}},
-        {"@type":"Question","name":"What is the most affordable town north of Toronto?","acceptedAnswer":{"@type":"Answer","text":"For ${MARKET_DATA.period}, Georgina had the lowest exact average sale price among the seven NorthSide GTA municipalities at ${GUIDE_MARKET.georgina.averageSalePrice}. Scugog was ${GUIDE_MARKET.scugog.averageSalePrice}, and Uxbridge was ${GUIDE_MARKET.uxbridge.averageSalePrice}. Source: ${MARKET_DATA.source}."}},
+        {"@type":"Question","name":"What is the most affordable town north of Toronto?","acceptedAnswer":{"@type":"Answer","text":"For ${MARKET_DATA.period}, ${GUIDE_LOWEST_AVERAGE.name} had the lowest average sale price among the seven NorthSide GTA municipalities at ${GUIDE_LOWEST_AVERAGE.averageSalePrice} across all home types. Source: ${MARKET_DATA.source}."}},
         {"@type":"Question","name":"What is Uxbridge Ontario known for?","acceptedAnswer":{"@type":"Answer","text":"Uxbridge is officially Canada's Trail Capital, with over 300 kilometres of trails on the Oak Ridges Moraine. It is also known for its equestrian community, heritage downtown, Dagmar Ski Resort, and active arts and theatre scene."}}
       ]
     }
@@ -791,7 +794,7 @@ const PAGE_BODY_HTML = `
     </details>
     <details class="faq-item">
       <summary class="faq-summary">Which community north of Toronto is most affordable? <span class="faq-icon">+</span></summary>
-      <p class="faq-answer">For ${MARKET_DATA.period}, Georgina had the lowest exact average sale price among these seven municipalities at ${GUIDE_MARKET.georgina.averageSalePrice}. Scugog was ${GUIDE_MARKET.scugog.averageSalePrice}, and Uxbridge was ${GUIDE_MARKET.uxbridge.averageSalePrice}. Source: ${MARKET_DATA.source}.</p>
+      <p class="faq-answer">For ${MARKET_DATA.period}, ${GUIDE_LOWEST_AVERAGE.name} had the lowest average sale price among the seven NorthSide GTA municipalities at ${GUIDE_LOWEST_AVERAGE.averageSalePrice} across all home types. Source: ${MARKET_DATA.source}.</p>
     </details>
     <details class="faq-item">
       <summary class="faq-summary">How long is the commute from these communities to Toronto? <span class="faq-icon">+</span></summary>
