@@ -268,14 +268,19 @@ ${townAgentHtml("east-gwillimbury", "East Gwillimbury")}
     </tr><tr>
       <td><div class="school-name">Dr. John M. Denison SS</div><div class="school-type">Secondary (Newmarket)</div></td>
       <td class="school-rating">7.2/10</td>
-      <td class="school-note">Primary secondary school for EG residents</td>
-    </tr><tr>
-      <td><div class="school-name">Sacred Heart Catholic Elementary</div><div class="school-type">Catholic Elementary</div></td>
-      <td class="school-rating">7.6/10</td>
-      <td class="school-note">York Catholic District School Board</td>
+      <td class="school-note">Newmarket secondary school — confirm attendance eligibility by address</td>
     </tr></tbody>
     </table>
     <p style="font-size:11px;color:var(--ink4);margin-top:10px;line-height:1.65;">Ratings from Fraser Institute Ontario School Report Cards 2024/2025. School boundaries can change — verify directly with the relevant school board before making a property decision.</p>
+    <div style="margin-top:14px;padding:14px 16px;background:var(--cream);border-radius:var(--r);font-size:13px;line-height:1.75;">
+      <strong>Which school serves your address?</strong>
+      <p>Check the exact home address and intended school year with the school boards. A nearby school is not a guarantee of attendance; boundaries, programs and eligibility can differ.</p>
+      <ul style="padding-left:20px;margin-top:8px;">
+        <li><a href="https://schoollocator.yrdsb.ca/Index.html" style="text-decoration:underline;">York Region District School Board — address lookup</a></li>
+        <li><a href="https://locator.ycdsb.ca/" style="text-decoration:underline;">York Catholic District School Board — address lookup</a></li>
+      </ul>
+      <p style="margin-top:8px;">Confirm your result directly with the board before making a housing decision.</p>
+    </div>
         <div style="margin-top:18px;">
           <h2 style="font-size:18px;margin-bottom:10px;">Commute from East Gwillimbury</h2>
           <div style="background:var(--cream);border-radius:var(--r);padding:14px 16px;font-size:13px;color:var(--ink2);line-height:1.75;">
